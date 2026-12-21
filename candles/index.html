@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember &amp; Oak — Home Fragrance &amp; Slow Living | Concept design</title>
+<meta name="description" content="Ember & Oak — hand-poured candles, reed diffusers and slow-living home comforts. Coconut-soy wax, 45-hour burn, free UK delivery over £60.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/engine.css">
+<style>
+  :root{
+    --bg:#faf3e8; --surface:#f3e7d7; --ink:#33241a; --muted:#8a7360;
+    --accent:#b4552d; --accent-ink:#fff; --line:rgba(51,36,26,.16);
+    --font-display:"DM Serif Display",Georgia,serif;
+    --font-body:"DM Sans",system-ui,sans-serif;
+    --radius:18px; --btn-radius:999px;
+  }
+  .logo{text-transform:none;letter-spacing:.02em}
+  .logo small{letter-spacing:.3em}
+
+  /* Hero */
+  .hero{padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,7vw,5.5rem);overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .hero h1{font-size:clamp(2.7rem,6vw,4.6rem);margin:.8rem 0 1.1rem}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero-copy{color:var(--muted);font-size:1.12rem;max-width:34rem}
+  .hero-ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+  .note-chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.7rem}
+  .note-chips span{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.42rem .95rem;font-size:.83rem;font-weight:500}
+  .note-chips b{color:var(--accent);font-weight:700}
+  .hero-media{position:relative}
+  .hero-media img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 18px 18px;box-shadow:0 30px 60px rgba(51,36,26,.22)}
+  .hero-card{position:absolute;left:-1.2rem;bottom:1.6rem;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.25rem;box-shadow:0 18px 40px rgba(51,36,26,.16);max-width:250px}
+  .hero-card b{font-family:var(--font-display);font-size:1.05rem;display:block}
+  .hero-card span{color:var(--muted);font-size:.85rem}
+  @media(max-width:860px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-media{max-width:460px;margin:0 auto;width:100%}
+    .hero-card{left:.6rem}
+  }
+
+  /* Mood tiles */
+  .mood-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .mood-tile{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;display:block}
+  .mood-tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .mood-tile:hover img{transform:scale(1.05)}
+  .mood-tile .mood-label{position:absolute;inset:auto 0 0 0;padding:2.6rem 1.4rem 1.3rem;background:linear-gradient(transparent,rgba(38,24,15,.82));color:#fdf6ea}
+  .mood-label h3{font-size:1.55rem;margin-bottom:.25rem}
+  .mood-label p{font-size:.9rem;opacity:.88}
+  .mood-label .mood-link{display:inline-block;margin-top:.6rem;font-weight:700;font-size:.86rem;border-bottom:2px solid var(--accent)}
+  @media(max-width:760px){.mood-grid{grid-template-columns:1fr}.mood-tile{aspect-ratio:16/10}}
+
+  /* Scent finder banner */
+  .quiz-banner{background:var(--ink);color:#f7ecdc;border-radius:calc(var(--radius) + 10px);padding:clamp(2.2rem,5vw,3.6rem);display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+  .quiz-banner h2{font-size:clamp(1.9rem,4vw,2.8rem);margin:.5rem 0 .6rem}
+  .quiz-banner p{color:#d9c6ae;max-width:32rem}
+  .quiz-banner .eyebrow{color:#e0a37e}
+
+  /* Candle Club */
+  .club{background:var(--surface);border-block:1px solid var(--line)}
+  .club-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  .club-media img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:999px 999px 18px 18px}
+  .club h2{font-size:clamp(2rem,4.6vw,3.1rem);margin:.6rem 0 .8rem}
+  .club-copy{color:var(--muted);font-size:1.05rem;max-width:32rem}
+  .club-perks{list-style:none;margin:1.3rem 0;display:grid;gap:.5rem;font-size:.96rem}
+  .club-perks li::before{content:"✦ ";color:var(--accent);font-weight:700}
+  .plan-opts{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.4rem 0 1rem}
+  .plan-opt{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:.8rem 1.1rem;text-align:left;font-size:.92rem;line-height:1.35;transition:all .15s}
+  .plan-opt b{display:block;font-size:1rem}
+  .plan-opt span{color:var(--muted);font-size:.82rem}
+  .plan-opt.sel{border-color:var(--accent);background:var(--accent);color:var(--accent-ink)}
+  .plan-opt.sel span{color:rgba(255,255,255,.85)}
+  .club-price{font-family:var(--font-display);font-size:2rem}
+  .club-price s{color:var(--muted);font-size:1.25rem;margin-left:.5rem}
+  .club-save{color:var(--accent);font-weight:700;font-size:.92rem;margin-left:.6rem}
+  .club-note{color:var(--muted);font-size:.86rem;margin-top:.8rem}
+  @media(max-width:860px){.club-grid{grid-template-columns:1fr}.club-media{max-width:440px}}
+
+  /* Craft / story */
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+  .story-media img{width:100%;aspect-ratio:4/3.2;object-fit:cover;border-radius:var(--radius)}
+  .story h2{font-size:clamp(2rem,4.6vw,3.1rem);margin:.6rem 0 .9rem}
+  .story p{color:var(--muted);font-size:1.05rem;margin-bottom:1rem;max-width:33rem}
+  .craft-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem}
+  .craft-stats div{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+  .craft-stats b{font-family:var(--font-display);font-size:1.5rem;display:block;color:var(--accent)}
+  .craft-stats span{color:var(--muted);font-size:.82rem}
+  @media(max-width:860px){.story-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="announce">Free UK delivery over £60 · Code COSY10 for 10% off your first order</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#">Ember &amp; Oak<small>Home fragrance · Slow living</small></a>
+    <nav class="nav-links">
+      <a href="#shop">Shop</a>
+      <a href="#scent-finder">Scent Finder</a>
+      <a href="#subscription">Subscription</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-cart-open aria-label="Open shopping bag">🛍 <span class="cart-count"></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <p class="eyebrow">Hand-poured in small batches</p>
+        <h1>Light the candle.<br><em>Slow the evening down.</em></h1>
+        <p class="hero-copy">Warm, giftable home fragrance for people who believe a room should feel like a deep breath. Coconut-soy wax, a 45-hour burn, and scents blended to match the mood — not overwhelm it.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#shop">Shop bestsellers</a>
+          <button class="btn ghost" data-open-quiz>Find your scent</button>
+        </div>
+        <div class="note-chips" aria-label="Signature scent notes">
+          <span><b>Top</b> · smoked cedar</span>
+          <span><b>Heart</b> · amber &amp; clove</span>
+          <span><b>Base</b> · warm musk</span>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?q=80&w=900&auto=format&fit=crop" alt="Fireside Amber candle glowing in warm evening light">
+        <div class="hero-card">
+          <b>Fireside Amber</b>
+          <span>Our signature scent · £34 · ★ 4.9 from 1,284 reviews</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust bar -->
+  <div class="trustbar">
+    <div class="wrap">
+      <div><b>Hand-poured in small batches</b><span>Blended &amp; poured in our studio</span></div>
+      <div><b>45-hour burn</b><span>Classic 220g, clean coconut-soy wax</span></div>
+      <div><b>Free delivery over £60</b><span>Tracked &amp; plastic-free, 2–4 days</span></div>
+      <div><b>Gift wrap available</b><span>Handwritten message included</span></div>
+    </div>
+  </div>
+
+  <!-- Shop by mood -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Shop by mood</p>
+        <h2>How do you want the room to feel?</h2>
+        <p>Start with the feeling — we'll handle the fragrance. Tap a mood to filter the shop.</p>
+      </div>
+      <div class="mood-grid">
+        <a class="mood-tile reveal" href="#shop" data-shop-cat="Candles">
+          <img src="https://images.unsplash.com/photo-1596433809252-260c2745dfdd?q=80&w=900&auto=format&fit=crop" alt="A lit candle in a warm, cosy room">
+          <div class="mood-label">
+            <h3>Cosy evenings</h3>
+            <p>Amber, smoked oak and vanilla for blanket weather.</p>
+            <span class="mood-link">Shop candles →</span>
+          </div>
+        </a>
+        <a class="mood-tile reveal" href="#shop" data-shop-cat="Diffusers &amp; Oils">
+          <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?q=80&w=900&auto=format&fit=crop" alt="Botanical reed diffuser in bright morning light">
+          <div class="mood-label">
+            <h3>Wake up bright</h3>
+            <p>Bergamot, citrus and botanicals, all day long.</p>
+            <span class="mood-link">Shop diffusers &amp; oils →</span>
+          </div>
+        </a>
+        <a class="mood-tile reveal" href="#shop" data-shop-cat="Home Comforts">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=900&auto=format&fit=crop" alt="A calm, comfortable reading corner at home">
+          <div class="mood-label">
+            <h3>Calm &amp; reset</h3>
+            <p>Linen, stoneware and slow-living staples.</p>
+            <span class="mood-link">Shop home comforts →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section class="section" id="shop" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">The collection</p>
+        <h2>Poured, blended &amp; ready to gift</h2>
+        <p>Every candle is hand-poured in small batches with a clean coconut-soy blend. Filter by mood, search a scent note, or let the Scent Finder choose.</p>
+      </div>
+      <div class="shop-controls">
+        <div class="chips" id="filter-bar"></div>
+        <div class="shop-tools">
+          <input id="search-input" placeholder="Search candles, diffusers, gifts…">
+          <select id="sort-select" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Scent finder -->
+  <section class="section" id="scent-finder" style="padding-top:0">
+    <div class="wrap">
+      <div class="quiz-banner reveal">
+        <div>
+          <p class="eyebrow">Scent Finder</p>
+          <h2>Not sure where to start?</h2>
+          <p>Answer four quick questions about your mood, room and season, and we'll match you to the scents you'll actually burn to the bottom.</p>
+        </div>
+        <button class="btn light" data-open-quiz>Take the Scent Finder</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Candle Club subscription -->
+  <section class="section club" id="subscription">
+    <div class="wrap club-grid">
+      <div class="club-media reveal">
+        <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?q=80&w=900&auto=format&fit=crop" alt="Candlelight glow from a Candle Club seasonal candle">
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">The Candle Club</p>
+        <h2>A new scent, on your rhythm</h2>
+        <p class="club-copy">Each box brings a seasonal candle worth £34, a scent card and a little extra — matches, tea lights, sometimes a members-only pour. Members vote on upcoming scents.</p>
+        <ul class="club-perks">
+          <li>Save up to £7 on every box vs. buying solo</li>
+          <li>Free delivery on every club box</li>
+          <li>Pause, skip or cancel any time — no lock-in</li>
+        </ul>
+        <div class="plan-opts" role="group" aria-label="Choose your Candle Club frequency">
+          <button class="plan-opt sel" data-plan="Monthly" data-price="27"><b>Monthly</b><span>£27 per box · save £7</span></button>
+          <button class="plan-opt" data-plan="Every 2 months" data-price="29"><b>Every 2 months</b><span>£29 per box · save £5</span></button>
+          <button class="plan-opt" data-plan="Quarterly" data-price="31"><b>Quarterly</b><span>£31 per box · save £3</span></button>
+        </div>
+        <p>
+          <span class="club-price"><span id="club-price">£27</span><s>£34</s></span>
+          <span class="club-save" id="club-save">per box · you save £7</span>
+        </p>
+        <div class="hero-ctas">
+          <button class="btn" id="club-add">Add subscription to bag — Monthly, £27/box</button>
+        </div>
+        <p class="club-note">First box ships within 2 working days. Manage your plan any time from your account.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft / story -->
+  <section class="section story">
+    <div class="wrap story-grid">
+      <div class="reveal">
+        <p class="eyebrow">Our craft</p>
+        <h2>Poured slowly, on purpose</h2>
+        <p>Ember &amp; Oak started at a kitchen table with one amber candle and a stubborn belief: home fragrance should feel like hospitality, not perfume. Every batch is still blended, poured and labelled by hand in our studio.</p>
+        <p>We use a clean coconut-soy wax blend — no paraffin, no phthalates, lead-free cotton wicks — so the scent stays true from first light to the last evening, around 45 hours later.</p>
+        <div class="craft-stats">
+          <div><b>45 hrs</b><span>burn time, Classic 220g</span></div>
+          <div><b>100%</b><span>coconut-soy wax blend</span></div>
+          <div><b>Small</b><span>batches, poured by hand</span></div>
+        </div>
+        <div class="hero-ctas">
+          <button class="btn want-like-this" data-design="Ember &amp; Oak — Home &amp; candles design">I want something like this</button>
+        </div>
+      </div>
+      <div class="story-media reveal">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=900&auto=format&fit=crop" alt="A warm, calm living room styled for slow evenings">
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Reviews</p>
+        <h2>Loved, lit &amp; reordered</h2>
+        <p>4.9 average from thousands of cosy homes across the UK.</p>
+      </div>
+      <div class="reviews" id="reviews-grid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Before you light it</h2>
+        <p>Burn care, gifting, subscriptions and delivery — the short answers. Wren, our scent guide, can help with the rest.</p>
+      </div>
+      <div class="faq" id="faq-list"></div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section newsletter">
+    <div class="wrap reveal">
+      <p class="eyebrow">The Slow Post</p>
+      <h2 style="font-size:clamp(1.9rem,4vw,2.7rem);margin:.6rem 0 .7rem">10% off your first order</h2>
+      <p style="color:var(--muted);max-width:30rem;margin:0 auto">One thoughtful email a month — new scents, members' pours and slow-living notes. No noise, unsubscribe any time.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email address" aria-label="Email address" required>
+        <button class="btn" type="submit">Join &amp; save 10%</button>
+      </form>
+      <p class="form-note"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#">Ember &amp; Oak<small>Home fragrance · Slow living</small></a>
+        <p style="color:var(--muted);margin-top:1rem;max-width:19rem;font-size:.94rem">Hand-poured candles, diffusers and home comforts for slower evenings. Free UK delivery over £60.</p>
+        <div class="hero-ctas">
+          <button class="btn small want-like-this" data-design="Ember &amp; Oak — Home &amp; candles design">I want something like this</button>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#shop" data-shop-cat="Candles">Candles</a></li>
+          <li><a href="#shop" data-shop-cat="Diffusers &amp; Oils">Diffusers &amp; Oils</a></li>
+          <li><a href="#shop" data-shop-cat="Home Comforts">Home Comforts</a></li>
+          <li><a href="#subscription">The Candle Club</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#scent-finder">Scent Finder</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#shop">Gift wrap &amp; messages</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Good to know</h4>
+        <ul>
+          <li>Free UK delivery over £60</li>
+          <li>30-day returns, unburned</li>
+          <li>Damaged in transit? Replaced free</li>
+          <li>Wedding &amp; corporate gifting</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© Ember &amp; Oak — home fragrance &amp; slow living.</span>
+      <span class="concept-note">Concept design by Adams Oluwatimilehin</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/config.js"></script>
+<script src="data.js"></script>
+<script src="../assets/js/engine.js"></script>
+<script>
+  StoreEngine.init(window.BRAND);
+
+  /* Candle Club plan selector: updates displayed price + button text.
+     The subscription itself is the "candle-club" product in data.js,
+     so adding it to the bag uses the normal cart flow. */
+  (function () {
+    var priceEl = document.getElementById("club-price");
+    var saveEl = document.getElementById("club-save");
+    var addBtn = document.getElementById("club-add");
+    var opts = Array.prototype.slice.call(document.querySelectorAll(".plan-opt"));
+    opts.forEach(function (opt) {
+      opt.addEventListener("click", function () {
+        opts.forEach(function (o) { o.classList.remove("sel"); });
+        opt.classList.add("sel");
+        var price = Number(opt.dataset.price);
+        priceEl.textContent = "£" + price;
+        saveEl.textContent = "per box · you save £" + (34 - price);
+        addBtn.textContent = "Add subscription to bag — " + opt.dataset.plan + ", £" + price + "/box";
+      });
+    });
+    addBtn.addEventListener("click", function () {
+      var sel = document.querySelector(".plan-opt.sel");
+      StoreEngine.addToCart('candle-club', sel.dataset.plan + " plan", 1, false, Number(sel.dataset.price));
+    });
+  })();
+</script>
+</body>
+</html>

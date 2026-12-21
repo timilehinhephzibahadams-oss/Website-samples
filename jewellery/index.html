@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURELLE — Fine Jewellery in 18k Gold | Concept design</title>
+<meta name="description" content="AURELLE — fine jewellery in solid 18k recycled gold. Certified diamonds, hand-matched pearls, insured delivery and a lifetime warranty.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/engine.css">
+<style>
+  :root{
+    --bg:#0d0b09; --surface:#171310; --ink:#f2ead9; --muted:#a89a83;
+    --accent:#c9a45c; --accent-ink:#171106; --line:rgba(201,164,92,.25);
+    --font-display:"Cinzel",Georgia,serif; --font-body:"Montserrat",system-ui,sans-serif;
+    --radius:2px; --btn-radius:0; --shadow:0 24px 60px rgba(0,0,0,.65);
+  }
+  body{font-weight:300;letter-spacing:.01em}
+  h1,h2,h3{letter-spacing:.06em;text-transform:uppercase}
+  .eyebrow{color:var(--accent);letter-spacing:.34em}
+  .btn{text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;padding:1rem 2.1rem}
+  .btn.ghost{border-color:rgba(242,234,217,.45);color:var(--ink)}
+  .btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+  .announce{letter-spacing:.24em;font-weight:600;font-size:.72rem}
+  .logo{letter-spacing:.42em;font-size:1.35rem;font-weight:600}
+  .logo small{letter-spacing:.42em}
+  .nav-links{letter-spacing:.14em;text-transform:uppercase;font-size:.76rem;font-weight:500}
+  .nav-links a:hover{color:var(--accent);opacity:1}
+  .icon-btn{border-radius:0}
+  .trustbar{background:var(--surface)}
+  .trustbar b{font-family:var(--font-display);letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;font-weight:600}
+  .trustbar span{font-size:.8rem}
+
+  /* Hero */
+  .hero{position:relative;min-height:92vh;display:grid;place-items:center;text-align:center;overflow:hidden;
+    background:url("https://images.unsplash.com/photo-1573408301185-9146fe634ad0?q=80&w=1800&auto=format&fit=crop") center/cover no-repeat}
+  .hero::before{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(13,11,9,.72) 0%,rgba(13,11,9,.45) 45%,rgba(13,11,9,.92) 100%)}
+  .hero-in{position:relative;z-index:1;max-width:860px;padding:6rem 1.5rem}
+  .hero .eyebrow{margin-bottom:1.4rem}
+  .hero h1{font-size:clamp(2.4rem,6.4vw,4.6rem);font-weight:500;line-height:1.15;color:var(--ink)}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .gold-rule{width:72px;height:1px;background:var(--accent);margin:2rem auto;border:none}
+  .hero p{color:#d8cdb4;font-size:1.06rem;max-width:600px;margin:0 auto 2.4rem}
+  .hero-ctas{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+  .hero-note{margin-top:1.6rem;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+
+  /* Collections */
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  @media(max-width:820px){.tiles{grid-template-columns:1fr}}
+  .tile{position:relative;display:block;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5;background:var(--surface)}
+  @media(max-width:820px){.tile{aspect-ratio:16/10}}
+  .tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease;filter:brightness(.82)}
+  .tile:hover img{transform:scale(1.06)}
+  .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(13,11,9,.88) 100%)}
+  .tile-label{position:absolute;left:0;right:0;bottom:0;z-index:1;text-align:center;padding:1.8rem 1rem}
+  .tile-label h3{font-size:1.45rem;font-weight:500;color:var(--ink)}
+  .tile-label span{display:block;margin-top:.45rem;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+
+  /* Shop refinements on dark */
+  .chip{border-radius:0;letter-spacing:.12em;text-transform:uppercase;font-size:.74rem;padding:.6rem 1.15rem}
+  .shop-tools input,.shop-tools select{border-radius:0;background:var(--surface);color:var(--ink)}
+  .shop-tools input::placeholder{color:var(--muted)}
+  .card-media{border:1px solid var(--line)}
+  .card-name{font-family:var(--font-display);letter-spacing:.05em;font-weight:500}
+  .card-cat{color:var(--accent)}
+  .badge{border-radius:0;letter-spacing:.2em}
+  .quick{border-radius:0;letter-spacing:.14em;text-transform:uppercase;font-size:.76rem}
+  .card-add{border-radius:0;letter-spacing:.16em;text-transform:uppercase;font-size:.76rem;padding:.75rem}
+  .review{background:var(--surface)}
+  .review p{color:#e3d9c2}
+  .faq-q{font-family:var(--font-display);letter-spacing:.04em;font-weight:500;font-size:1rem}
+  .faq-q span{color:var(--accent)}
+
+  /* Gift finder banner */
+  .gift-banner{border:1px solid var(--line);background:
+    radial-gradient(ellipse at 50% -20%,rgba(201,164,92,.22),transparent 60%),var(--surface);
+    text-align:center;padding:clamp(3rem,7vw,5rem) 1.5rem}
+  .gift-banner h2{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:500;margin:.8rem 0 1rem}
+  .gift-banner p{color:var(--muted);max-width:560px;margin:0 auto 2rem}
+
+  /* Craftsmanship */
+  .craft{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+  @media(max-width:860px){.craft{grid-template-columns:1fr}}
+  .craft-media{border:1px solid var(--line);outline:1px solid var(--line);outline-offset:12px;margin:12px}
+  .craft-media img{width:100%;height:100%;min-height:440px;object-fit:cover}
+  .craft h2{font-size:clamp(1.9rem,4.2vw,2.9rem);font-weight:500;margin:.8rem 0 1.1rem}
+  .craft>p,.craft-copy>p{color:var(--muted);margin-bottom:1rem}
+  .craft-list{list-style:none;margin-top:1.8rem;display:grid;gap:1.3rem}
+  .craft-list li{border-top:1px solid var(--line);padding-top:1.1rem}
+  .craft-list b{font-family:var(--font-display);letter-spacing:.14em;text-transform:uppercase;font-size:.88rem;font-weight:600;display:block;margin-bottom:.3rem}
+  .craft-list span{color:var(--muted);font-size:.94rem}
+
+  /* Appointment */
+  .appointment{text-align:center;border-block:1px solid var(--line);background:var(--surface)}
+  .appointment h2{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:500;margin:.8rem 0 1rem}
+  .appointment p{color:var(--muted);max-width:600px;margin:0 auto 2.2rem}
+  .appointment-ctas{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+
+  .newsletter input{border-radius:0;background:var(--bg)}
+  .newsletter input::placeholder{color:var(--muted)}
+  footer{background:#0a0806}
+  footer h4{color:var(--accent)}
+  .foot-logo{font-family:var(--font-display);font-size:1.5rem;letter-spacing:.42em;margin-bottom:1rem}
+  .foot-blurb{color:var(--muted);font-size:.92rem;max-width:320px}
+  .concept-note{color:var(--muted)}
+  /* Engine chrome on dark */
+  .drawer,.modal-box,.chat-panel{border:1px solid var(--line)}
+  .chat-head .x-btn{border-color:rgba(23,17,6,.4)}
+  .variant-opts button,.quiz-opts button,.quiz-result,.chat-product,.chat-lead,.field input,.field textarea{border-radius:2px}
+  .code-pill{border-radius:2px;color:var(--accent)}
+</style>
+</head>
+<body>
+
+<div class="announce">Complimentary insured delivery over £150 &nbsp;·&nbsp; 10% off your first order with AURELLE10</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#">Aurelle<small>Fine Jewellery · London</small></a>
+    <nav class="nav-links">
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#gift">Gift Finder</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-cart-open aria-label="Open shopping bag">🛍<span class="cart-count"></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-in">
+    <p class="eyebrow">Solid 18k Recycled Gold · Hand-Finished</p>
+    <h1>Jewellery she'll<br>treasure <em>for a lifetime</em></h1>
+    <hr class="gold-rule">
+    <p>Certified diamonds, hand-matched pearls and heirloom gold — made in our atelier, delivered fully insured, and covered by our lifetime warranty.</p>
+    <div class="hero-ctas">
+      <a class="btn" href="#shop">Shop the collection</a>
+      <button class="btn ghost" data-open-quiz>Find her gift</button>
+    </div>
+    <p class="hero-note">Insured delivery · 60-day returns · Lifetime warranty</p>
+  </div>
+</section>
+
+<!-- Trust bar -->
+<div class="trustbar">
+  <div class="wrap">
+    <div><b>Insured Delivery</b><span>Free over £150, signature on arrival</span></div>
+    <div><b>60-Day Returns</b><span>With free insured collection</span></div>
+    <div><b>Lifetime Warranty</b><span>Repairs &amp; re-polishing, forever</span></div>
+    <div><b>Certified Stones</b><span>Conflict-free, independently graded</span></div>
+  </div>
+</div>
+
+<!-- Collections -->
+<section class="section" id="collections">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">The Collections</p>
+      <h2>Begin with a silhouette</h2>
+      <p>Three ways into the atelier — each piece solid 18k gold, hallmarked in London.</p>
+    </div>
+    <div class="tiles">
+      <a class="tile reveal" href="#shop" data-shop-cat="Rings">
+        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&w=900&auto=format&fit=crop" alt="Halo diamond ring in 18k gold" loading="lazy">
+        <span class="tile-label"><h3>Rings</h3><span>Shop rings →</span></span>
+      </a>
+      <a class="tile reveal" href="#shop" data-shop-cat="Necklaces">
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=900&auto=format&fit=crop" alt="Pearl strand necklace with gold clasp" loading="lazy">
+        <span class="tile-label"><h3>Necklaces</h3><span>Shop necklaces →</span></span>
+      </a>
+      <a class="tile reveal" href="#shop" data-shop-cat="Earrings">
+        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=900&auto=format&fit=crop" alt="Sapphire cluster earrings in gold" loading="lazy">
+        <span class="tile-label"><h3>Earrings</h3><span>Shop earrings →</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Shop -->
+<section class="section" id="shop" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">The Atelier Edit</p>
+      <h2>Twelve pieces, made to keep</h2>
+      <p>Every design in solid 18k recycled gold — yellow, rose or white — with certified stones and our lifetime warranty.</p>
+    </div>
+    <div class="shop-controls">
+      <div class="chips" id="filter-bar"></div>
+      <div class="shop-tools">
+        <input id="search-input" type="search" placeholder="Search rings, necklaces, gold…" aria-label="Search jewellery">
+        <select id="sort-select" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="rating">Top rated</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </div>
+    </div>
+    <div class="grid" id="product-grid"></div>
+  </div>
+</section>
+
+<!-- Gift finder -->
+<section class="section" id="gift" style="padding-top:0">
+  <div class="wrap">
+    <div class="gift-banner reveal">
+      <p class="eyebrow">The Gift Finder</p>
+      <h2>Four questions.<br>One unforgettable piece.</h2>
+      <p>Tell us the occasion, her style and the metal she loves — our concierge edit will do the rest, gift-boxed with a hand-written card.</p>
+      <button class="btn" data-open-quiz>Start the Gift Finder</button>
+    </div>
+  </div>
+</section>
+
+<!-- Craftsmanship -->
+<section class="section" style="padding-top:0">
+  <div class="wrap craft">
+    <div class="craft-media reveal">
+      <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?q=80&w=1200&auto=format&fit=crop" alt="Layered gold necklaces worn" loading="lazy">
+    </div>
+    <div class="craft-copy reveal">
+      <p class="eyebrow">Craftsmanship</p>
+      <h2>Made slowly,<br>worn forever</h2>
+      <p>We don't plate, we don't rush, and we don't compromise on the metal. Every AURELLE piece begins as recycled gold and ends under the hands of a master goldsmith.</p>
+      <ul class="craft-list">
+        <li><b>18k Recycled Gold</b><span>Solid, never plated — cast from 100% recycled gold, nickel-free in white gold, and hallmarked in London.</span></li>
+        <li><b>Hand-Finished</b><span>Stones set, edges softened and surfaces polished by hand, so no two pieces leave the atelier quite alike.</span></li>
+        <li><b>Lifetime Warranty</b><span>Complimentary repairs, re-polishing and an annual clean-and-check for as long as the piece is hers.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Appointment / want-like-this -->
+<section class="section appointment">
+  <div class="wrap reveal">
+    <p class="eyebrow">Private Viewings</p>
+    <h2>See it in the light<br>it was made for</h2>
+    <p>Book an hour at our London salon with a specialist — the full collection to try, honest guidance on sizing and stones, and no obligation whatsoever.</p>
+    <div class="appointment-ctas">
+      <button class="btn want-like-this" data-design="AURELLE — Jewellery design">I want something like this</button>
+      <button class="btn ghost" data-open-chat>Book a private viewing</button>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">Client Stories</p>
+      <h2>Moments we're honoured to be part of</h2>
+    </div>
+    <div class="reviews" id="reviews-grid"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">Questions</p>
+      <h2>Everything, answered</h2>
+      <p>Sizing, engraving, warranty and insured delivery — or ask Céleste, our concierge, in the chat.</p>
+    </div>
+    <div class="faq" id="faq-list"></div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="section newsletter">
+  <div class="wrap reveal">
+    <p class="eyebrow">The Private List</p>
+    <h2 style="font-size:clamp(1.8rem,4vw,2.6rem);font-weight:500;margin:.8rem 0">First view of new pieces, 10% off your first</h2>
+    <p style="color:var(--muted)">One elegant letter a month — new designs, atelier stories, private previews. Never more.</p>
+    <div>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email address" aria-label="Email address" required>
+        <button class="btn" type="submit">Join the list</button>
+      </form>
+      <p class="form-note"></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">AURELLE</div>
+        <p class="foot-blurb">Fine jewellery in solid 18k recycled gold. Designed in London, hand-finished in our atelier, treasured for a lifetime.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#shop" data-shop-cat="Rings">Rings</a></li>
+          <li><a href="#shop" data-shop-cat="Necklaces">Necklaces</a></li>
+          <li><a href="#shop" data-shop-cat="Earrings">Earrings</a></li>
+          <li><a href="#shop" data-shop-cat="Bracelets">Bracelets</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The House</h4>
+        <ul>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#gift">Gift Finder</a></li>
+          <li><a href="#reviews">Client stories</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Care</h4>
+        <ul>
+          <li>Insured delivery over £150</li>
+          <li>60-day returns</li>
+          <li>Lifetime warranty</li>
+          <li>Complimentary first resize</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 AURELLE. All prices in GBP.</span>
+      <span class="concept-note">Concept design by Adams Oluwatimilehin</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/config.js"></script>
+<script src="data.js"></script>
+<script src="../assets/js/engine.js"></script>
+<script>StoreEngine.init(BRAND);</script>
+</body>
+</html>
