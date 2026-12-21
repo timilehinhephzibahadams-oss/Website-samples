@@ -6,7 +6,7 @@ quiz, checkout demo), and tap **“I want something like this”** to start a pr
 
 **Positioning:** Stores that convert. Ads that scale.
 
-## What's inside (Batch 1)
+## What's inside (Batches 1–2)
 
 | Route | Design | Sector | Signature features |
 |-------|--------|--------|--------------------|
@@ -15,11 +15,14 @@ quiz, checkout demo), and tap **“I want something like this”** to start a pr
 | `/beauty/` | **LUMIA Skin** | Beauty & skincare | Skin quiz → personalised ritual, skin-coach chatbot (Mia) |
 | `/candles/` | **Ember & Oak** | Home, candles & fragrance | Scent finder, Candle Club subscription, scent-guide chatbot (Wren) |
 | `/jewellery/` | **AURELLE** | Jewellery | Dark luxury, gift finder, concierge chatbot (Céleste) |
+| `/clothing/` | **KOVA Studio** | Clothing & streetwear | Bold drop-culture label, drop-finder quiz, fit chatbot (Kai) |
+| `/home-decor/` | **Haven & Hue** | Home decor & furniture | Warm interiors store, room-finder quiz, stylist chatbot (Maya) |
+| `/games/` | **PIXELFORGE** | Games & gaming gear | Dark neon gaming store, setup-finder quiz, gear chatbot (Nova) |
 
-The other 16 sectors (hair & wigs, supplements, activewear, pet, food/coffee,
+The remaining sectors (hair & wigs, supplements, activewear, pet, food/coffee,
 baby & kids, gadgets, furniture, restaurant, clinic, real estate, hotel,
 coaching, law/accounting, SaaS/AI, salon) appear on the hub as **coming soon**
-cards and get built in Batches 2–5.
+cards and get built in later batches.
 
 Every demo is a full store: announcement bar, nav, hero, collections, 12
 products with variants, quick-view, working cart drawer with free-shipping
@@ -50,7 +53,7 @@ assets/css/engine.css       Shared store components (themed per demo)
 assets/js/config.js         ← EDIT ME: WhatsApp number
 assets/js/hub.js            Gallery data, filters, pair links, assistant
 assets/js/engine.js         Cart, chatbot, quiz, checkout, lead capture
-fashion/  beauty/  candles/  jewellery/
+fashion/  beauty/  candles/  jewellery/  clothing/  home-decor/  games/
   index.html                Brand page (layout + copy + theme variables)
   data.js                   BRAND object: products, quiz, chatbot intents, reviews, FAQs
 ```
@@ -98,12 +101,12 @@ Repo → Settings → Pages → Deploy from branch `main`, folder `/ (root)`.
   across 20 sectors — open any of them, they're fully working stores.”
 - **Curated pair:** use the hub's “Send a client 2 designs” builder, or craft
   the URL yourself: `https://your-domain/?pick=beauty,candles`
-  (slugs: `fashion`, `beauty`, `candles`, `jewellery`). The client sees only
+  (slugs: `fashion`, `beauty`, `candles`, `jewellery`, `clothing`, `home-decor`, `games`). The client sees only
   those two, with a link to the full gallery.
 - **DM script:** “I picked 2 designs that fit your brand — take a look and
   tell me which direction you like.”
 
-## Adding Batch 2 sites
+## Adding more sites
 
 1. Copy a demo folder (e.g. `candles/`) to the new slug (e.g. `hair/`).
 2. Rewrite `index.html`: new brand, fonts, CSS-variable palette, layout, copy.

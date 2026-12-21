@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haven &amp; Hue — Furniture, Lighting &amp; Home Decor | Concept design</title>
+<meta name="description" content="Haven & Hue — warm, considered furniture, lighting and home decor in cream, clay, olive and brass. Free UK delivery over £100, 60-day sofa home trial. Concept design by Adams Oluwatimilehin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/engine.css">
+<style>
+  :root{
+    --bg:#f8f2e7; --surface:#f0e7d6; --ink:#2e2a21; --muted:#7d7260;
+    --accent:#59613f; --accent-ink:#f8f2e7; --line:rgba(46,42,33,.16);
+    --brass:#a8824f; --clay:#b06a48;
+    --font-display:"Fraunces",Georgia,serif;
+    --font-body:"Inter",system-ui,sans-serif;
+    --radius:10px; --btn-radius:999px;
+  }
+  .announce{background:#3f4630;letter-spacing:.14em}
+  .logo{text-transform:none;letter-spacing:.01em;font-weight:600}
+  .logo small{letter-spacing:.32em}
+  .eyebrow{color:var(--clay)}
+  .badge{background:var(--clay)}
+  .cart-count{background:var(--clay)}
+  .stars{color:var(--brass)}
+
+  /* Hero — interior-magazine split with brass offset frame */
+  .hero{padding:clamp(2.4rem,5vw,4.5rem) 0 clamp(3rem,6vw,5rem);overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .hero h1{font-size:clamp(2.8rem,6vw,4.9rem);font-weight:500;margin:.9rem 0 1.2rem}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero-copy{color:var(--muted);font-size:1.12rem;max-width:33rem}
+  .hero-ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.9rem}
+  .palette{display:flex;align-items:center;gap:.9rem;margin-top:2.1rem}
+  .palette .swatches{display:flex}
+  .palette i{width:30px;height:30px;border-radius:50%;border:2px solid var(--bg);margin-left:-8px;display:block}
+  .palette i:first-child{margin-left:0}
+  .palette span{font-size:.85rem;color:var(--muted);max-width:15rem;line-height:1.4}
+  .palette b{color:var(--ink)}
+  .hero-media{position:relative}
+  .hero-media::before{content:"";position:absolute;inset:-18px -18px auto auto;width:72%;height:72%;border:1.5px solid var(--brass);border-radius:var(--radius);z-index:0}
+  .hero-media img{position:relative;z-index:1;width:100%;aspect-ratio:4/3.6;object-fit:cover;border-radius:var(--radius);box-shadow:0 32px 64px rgba(46,42,33,.24)}
+  .shop-look{position:absolute;z-index:2;left:-1.4rem;bottom:1.6rem;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.3rem;box-shadow:0 20px 44px rgba(46,42,33,.18);max-width:270px}
+  .shop-look small{letter-spacing:.24em;text-transform:uppercase;font-size:.64rem;font-weight:700;color:var(--clay)}
+  .shop-look b{font-family:var(--font-display);font-size:1.12rem;font-weight:600;display:block;margin:.25rem 0 .15rem}
+  .shop-look span{color:var(--muted);font-size:.86rem}
+  .hero-meta{display:flex;gap:2.4rem;flex-wrap:wrap;margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+  .hero-meta b{font-family:var(--font-display);font-size:1.55rem;font-weight:600;display:block;line-height:1}
+  .hero-meta span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  @media(max-width:900px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-media{max-width:560px}
+    .shop-look{left:.7rem}
+  }
+
+  /* Room tiles */
+  .room-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+  .room-tile{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:3/3.9;display:block;background:var(--surface)}
+  .room-tile:nth-child(even){margin-top:2.2rem}
+  .room-tile img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+  .room-tile:hover img{transform:scale(1.06)}
+  .room-label{position:absolute;inset:auto 0 0 0;padding:2.8rem 1.3rem 1.25rem;background:linear-gradient(transparent,rgba(38,34,24,.84));color:#f8f2e7}
+  .room-label small{letter-spacing:.26em;text-transform:uppercase;font-size:.64rem;font-weight:700;opacity:.85}
+  .room-label h3{font-size:1.5rem;font-weight:500;margin:.25rem 0 .3rem}
+  .room-label p{font-size:.88rem;opacity:.9}
+  .room-label .room-link{display:inline-block;margin-top:.65rem;font-weight:700;font-size:.85rem;border-bottom:2px solid var(--brass);padding-bottom:1px}
+  @media(max-width:900px){.room-grid{grid-template-columns:1fr 1fr}.room-tile:nth-child(even){margin-top:0}.room-tile{aspect-ratio:3/3.4}}
+  @media(max-width:520px){.room-grid{grid-template-columns:1fr}.room-tile{aspect-ratio:16/10}}
+
+  /* Quiz banner */
+  .quiz-banner{background:#3f4630;color:#f3ecdc;border-radius:calc(var(--radius) + 8px);padding:clamp(2.2rem,5vw,3.6rem);display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap;position:relative;overflow:hidden}
+  .quiz-banner::after{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border:1.5px solid rgba(168,130,79,.55);border-radius:50%}
+  .quiz-banner h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:500;margin:.5rem 0 .6rem}
+  .quiz-banner h2 em{font-style:italic;color:#d8b98a}
+  .quiz-banner p{color:#ddd2ba;max-width:33rem}
+  .quiz-banner .eyebrow{color:#d8b98a}
+  .quiz-banner .btn{position:relative;z-index:1}
+
+  /* Editorial / story */
+  .story{background:var(--surface);border-block:1px solid var(--line)}
+  .story-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .story-media{position:relative;padding-bottom:3.2rem}
+  .story-media img.big{width:86%;aspect-ratio:4/3.4;object-fit:cover;border-radius:var(--radius)}
+  .story-media img.small{position:absolute;right:0;bottom:0;width:46%;aspect-ratio:4/3.2;object-fit:cover;border:8px solid var(--surface);border-radius:var(--radius)}
+  .story h2{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:500;margin:.6rem 0 .9rem}
+  .story h2 em{font-style:italic;color:var(--accent)}
+  .story p{color:var(--muted);font-size:1.05rem;margin-bottom:1rem;max-width:33rem}
+  .story-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.8rem 0}
+  .story-stats div{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+  .story-stats b{font-family:var(--font-display);font-size:1.5rem;font-weight:600;display:block;color:var(--clay)}
+  .story-stats span{color:var(--muted);font-size:.82rem}
+  @media(max-width:900px){.story-grid{grid-template-columns:1fr}.story-media{max-width:540px}}
+
+  .review p{font-family:var(--font-display);font-size:1.08rem;line-height:1.5}
+  @media(max-width:560px){.logo{font-size:1.05rem}.logo small{letter-spacing:.14em;font-size:.5rem}.nav-actions{flex:none}.icon-btn{width:38px;height:38px}}
+  .newsletter h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:500;margin:.6rem 0 .7rem}
+  .newsletter h2 em{font-style:italic;color:var(--accent)}
+</style>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%233f4630'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%23f3ecdc' font-family='Georgia'>H</text></svg>">
+</head>
+<body>
+
+<div class="announce">Free UK delivery over £100 · 60-day sofa home trial · Code HAVEN10 for 10% off</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#">Haven &amp; Hue<small>Furniture · Lighting · Decor</small></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#rooms">Rooms</a>
+      <a href="#shop">Shop</a>
+      <a href="#room-finder">Room Finder</a>
+      <a href="#story">Our Story</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="icon-btn" href="#shop" aria-label="Search the collection">⌕</a>
+      <button class="icon-btn" data-open-chat aria-label="Account and styling help">👤</button>
+      <button class="icon-btn" data-cart-open aria-label="Open shopping bag">🛍 <span class="cart-count"></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <p class="eyebrow">The Warm Minimal Edit · Autumn</p>
+        <h1>Rooms that feel<br><em>like coming home.</em></h1>
+        <p class="hero-copy">Furniture, lighting and finishing touches in warm cream, clay, olive and brushed brass — pieces chosen to work together, so your room looks styled rather than assembled.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#shop">Shop the collection</a>
+          <button class="btn ghost" data-open-quiz>Take the Room Finder</button>
+        </div>
+        <div class="palette" aria-label="Haven and Hue house palette">
+          <div class="swatches" aria-hidden="true">
+            <i style="background:#f0e7d6"></i><i style="background:#b06a48"></i><i style="background:#59613f"></i><i style="background:#a8824f"></i>
+          </div>
+          <span><b>The house palette</b> — cream, clay, olive &amp; brass, in every piece we make.</span>
+        </div>
+        <div class="hero-meta">
+          <div><b>4.9★</b><span>5,400+ reviews</span></div>
+          <div><b>60 days</b><span>Sofa home trial</span></div>
+          <div><b>£100+</b><span>Free UK delivery</span></div>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=1200&auto=format&fit=crop" alt="Warm, sophisticated living room in cream, clay and olive tones">
+        <div class="shop-look">
+          <small>Shop the look</small>
+          <b>The Haven Living Room</b>
+          <span>Sofa, rug &amp; brass lamp from £1,877 · ★ 4.9</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust bar -->
+  <div class="trustbar">
+    <div class="wrap">
+      <div><b>Free delivery over £100</b><span>Two-person furniture delivery &amp; assembly</span></div>
+      <div><b>60-day home trial</b><span>Sofas &amp; armchairs, free collection</span></div>
+      <div><b>Free room consultation</b><span>20 minutes with a stylist, no obligation</span></div>
+      <div><b>Secure payment</b><span>Cards, Apple Pay &amp; 3 interest-free payments</span></div>
+    </div>
+  </div>
+
+  <!-- Shop by room -->
+  <section class="section" id="rooms">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Shop by room</p>
+        <h2>Start with the room, <em style="font-style:italic;color:var(--accent)">not the product</em></h2>
+        <p>Every Haven &amp; Hue piece shares the same warm palette, so whatever you choose, it will sit happily together. Tap a room to filter the shop.</p>
+      </div>
+      <div class="room-grid">
+        <a class="room-tile reveal" href="#shop" data-shop-cat="Furniture">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=900&auto=format&fit=crop" alt="Bright living room with a comfortable sofa">
+          <div class="room-label">
+            <small>Anchor pieces</small>
+            <h3>Living Room</h3>
+            <p>Sofas, armchairs &amp; oak tables.</p>
+            <span class="room-link">Shop furniture →</span>
+          </div>
+        </a>
+        <a class="room-tile reveal" href="#shop" data-shop-cat="Textiles">
+          <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?q=80&w=900&auto=format&fit=crop" alt="Calm bedroom with layered linen bedding">
+          <div class="room-label">
+            <small>Soft layers</small>
+            <h3>Bedroom &amp; Textiles</h3>
+            <p>Linen bedding, cushions &amp; wool rugs.</p>
+            <span class="room-link">Shop textiles →</span>
+          </div>
+        </a>
+        <a class="room-tile reveal" href="#shop" data-shop-cat="Lighting">
+          <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?q=80&w=900&auto=format&fit=crop" alt="Warm sculptural pendant lighting">
+          <div class="room-label">
+            <small>The evening glow</small>
+            <h3>Lighting</h3>
+            <p>Brass lamps &amp; sculptural pendants.</p>
+            <span class="room-link">Shop lighting →</span>
+          </div>
+        </a>
+        <a class="room-tile reveal" href="#shop" data-shop-cat="Decor">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=900&auto=format&fit=crop" alt="Styled interior with framed art and decor">
+          <div class="room-label">
+            <small>Finishing touches</small>
+            <h3>Decor &amp; Mirrors</h3>
+            <p>Vases, art, planters &amp; arched mirrors.</p>
+            <span class="room-link">Shop decor →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section class="section" id="shop" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">The collection</p>
+        <h2>Twelve pieces, one palette</h2>
+        <p>Filter by room, search a material or finish, or let the Room Finder pull a set together for you. Tap quick view for dimensions and care notes.</p>
+      </div>
+      <div class="shop-controls">
+        <div class="chips" id="filter-bar"></div>
+        <div class="shop-tools">
+          <input id="search-input" type="search" placeholder="Search sofas, lamps, linen…" aria-label="Search products">
+          <select id="sort-select" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Room Finder -->
+  <section class="section" id="room-finder" style="padding-top:0">
+    <div class="wrap">
+      <div class="quiz-banner reveal">
+        <div>
+          <p class="eyebrow">Room Finder</p>
+          <h2>Not sure where to <em>begin?</em></h2>
+          <p>Answer four quick questions about your room, palette and the feeling you're after at 7pm — we'll pull three pieces that work as a set, not just one by one.</p>
+        </div>
+        <button class="btn light" data-open-quiz>Find my room →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial / story -->
+  <section class="section story" id="story">
+    <div class="wrap story-grid">
+      <div class="story-media reveal">
+        <img class="big" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=900&auto=format&fit=crop" alt="Calm, warm interior styled in the Haven and Hue palette">
+        <img class="small" src="https://images.unsplash.com/photo-1463320726281-696a485928c7?q=80&w=900&auto=format&fit=crop" alt="Houseplants in terracotta and ceramic planters">
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">Our story</p>
+        <h2>Designed as a room,<br><em>not a catalogue</em></h2>
+        <p>Haven &amp; Hue began with a frustration: beautiful pieces that refused to sit together. So we design every collection as one room — one warm palette of cream, clay, olive and brass, shared across furniture, lighting and decor.</p>
+        <p>Natural materials do the heavy lifting: European oak, stonewashed flax, hand-loomed wool and hand-thrown stoneware, made by workshops we can name and built to be kept, not replaced.</p>
+        <div class="story-stats">
+          <div><b>1</b><span>palette across every piece</span></div>
+          <div><b>60 days</b><span>sofa &amp; armchair home trial</span></div>
+          <div><b>10 yrs</b><span>frame &amp; craftsmanship guarantee</span></div>
+        </div>
+        <div class="hero-ctas" style="margin-top:0">
+          <a class="btn" href="#shop">Shop the story</a>
+          <button class="btn ghost want-like-this" data-design="Haven &amp; Hue — Home Decor design">I want something like this</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Reviews</p>
+        <h2>Loved in real homes</h2>
+        <p>4.9 average from 5,400+ verified reviews across the UK.</p>
+      </div>
+      <div class="reviews" id="reviews-grid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Before it comes home</h2>
+        <p>Delivery, home trials, rug sizing and care — the short answers. Maya, our interior stylist, can help with the rest.</p>
+      </div>
+      <div class="faq" id="faq-list"></div>
+      <div style="text-align:center;margin-top:2.6rem">
+        <button class="btn want-like-this" data-design="Haven &amp; Hue — Home Decor design">I want something like this</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section newsletter">
+    <div class="wrap reveal">
+      <p class="eyebrow">The Haven Post</p>
+      <h2>10% off your <em>first room</em></h2>
+      <p style="color:var(--muted);max-width:30rem;margin:0 auto">One thoughtful email a month — new pieces, room tours and styling notes from Maya. No noise, unsubscribe any time.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email address" aria-label="Email address" required>
+        <button class="btn" type="submit">Join &amp; save 10%</button>
+      </form>
+      <p class="form-note"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#">Haven &amp; Hue<small>Furniture · Lighting · Decor</small></a>
+        <p style="color:var(--muted);margin-top:1rem;max-width:19rem;font-size:.94rem">Warm, considered pieces in cream, clay, olive and brass — designed as a room, not a catalogue. Free UK delivery over £100.</p>
+        <div class="hero-ctas">
+          <button class="btn small want-like-this" data-design="Haven &amp; Hue — Home Decor design">I want something like this</button>
+        </div>
+      </div>
+      <div>
+        <h4>Shop by room</h4>
+        <ul>
+          <li><a href="#shop" data-shop-cat="Furniture">Living Room</a></li>
+          <li><a href="#shop" data-shop-cat="Textiles">Bedroom &amp; Textiles</a></li>
+          <li><a href="#shop" data-shop-cat="Lighting">Lighting</a></li>
+          <li><a href="#shop" data-shop-cat="Decor">Decor &amp; Mirrors</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#room-finder">Room Finder</a></li>
+          <li><a href="#faq">Delivery &amp; home trial</a></li>
+          <li><a href="#faq">Rug sizing guide</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Good to know</h4>
+        <ul>
+          <li>Free UK delivery over £100</li>
+          <li>60-day sofa home trial</li>
+          <li>Free room consultation</li>
+          <li>10-year frame guarantee</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© Haven &amp; Hue — furniture, lighting &amp; home decor. Prices in GBP.</span>
+      <span class="concept-note">Concept design by Adams Oluwatimilehin</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/config.js"></script>
+<script src="data.js"></script>
+<script src="../assets/js/engine.js"></script>
+<script>StoreEngine.init(BRAND);</script>
+</body>
+</html>

@@ -21,6 +21,18 @@
       blurb: "Dark luxury fine jewellery with a gift finder and a concierge assistant for sizing and engraving.",
       tags: ["Dark luxury", "Gold", "Atelier"], features: ["Gift Finder", "Concierge Chat", "Insured Checkout"],
       img: IMG("1573408301185-9146fe634ad0"), href: "jewellery/" },
+    { slug: "clothing", live: true, type: "ecommerce", sector: "Clothing & Streetwear", brand: "KOVA Studio",
+      blurb: "Bold unisex streetwear label built around limited drops, with a fit-finder chatbot and drop quiz.",
+      tags: ["Streetwear", "Bold", "Drop culture"], features: ["Shop + Cart", "Drop Finder", "Fit Chatbot"],
+      img: IMG("1523398002811-999ca8dec234"), href: "clothing/" },
+    { slug: "home-decor", live: true, type: "ecommerce", sector: "Home Decor & Furniture", brand: "Haven & Hue",
+      blurb: "Warm, sophisticated interiors store — furniture, lighting and decor with a room-finder quiz and stylist chat.",
+      tags: ["Warm", "Editorial", "Room-based"], features: ["Room Finder", "Stylist Chat", "Shop the Look"],
+      img: IMG("1618220179428-22790b461013"), href: "home-decor/" },
+    { slug: "games", live: true, type: "ecommerce", sector: "Games & Gaming Gear", brand: "PIXELFORGE",
+      blurb: "Dark neon gaming store for controllers, battlestation gear and streaming kit, with a setup-finder quiz.",
+      tags: ["Dark neon", "Esports", "Battlestation"], features: ["Setup Finder", "Gear Chatbot", "Shop + Cart"],
+      img: IMG("1624705002806-5d72df19c3ad"), href: "games/" },
 
     { slug: "hair", type: "ecommerce", sector: "Hair & Wigs", brand: "Coming soon", hue: "linear-gradient(150deg,#7a2e4d,#3d1526)", mono: "H",
       blurb: "Bold glam store with shade & length selector and video-review social proof.", tags: ["Bold", "Glam"], features: ["Shade Selector", "Video Reviews"] },
@@ -81,7 +93,7 @@
   /* ---------- gallery ---------- */
   var state = { filter: "all", query: "" };
   var FILTERS = [
-    { id: "all", label: "All 20 sectors" },
+    { id: "all", label: "All designs" },
     { id: "live", label: "Live now" },
     { id: "ecommerce", label: "Ecommerce" },
     { id: "services", label: "Services" },
@@ -125,7 +137,7 @@
       return okF && okQ;
     });
     $("#gallery-grid").innerHTML = list.length ? list.map(cardHTML).join("")
-      : '<p class="empty-note">No design matches that search yet — try “fashion”, “skincare”, “candles” or “jewellery”.</p>';
+      : '<p class="empty-note">No design matches that search yet — try “streetwear”, “home decor”, “gaming” or “skincare”.</p>';
     bindWantButtons();
   }
 
@@ -216,9 +228,12 @@
 
   /* ---------- assistant ---------- */
   var SECTOR_MATCH = [
+    { keys: ["streetwear", "clothing", "hoodie", "sneaker", "urban clothing", "unisex clothing"], slug: "clothing", text: "KOVA Studio is your match — bold unisex streetwear built around limited drops, with a fit-finder chatbot that helps shoppers nail sizing before a drop sells out." },
+    { keys: ["home decor", "furniture", "interior", "sofa", "lamp", "rug", "mirror"], slug: "home-decor", text: "Haven & Hue fits perfectly — a warm interiors store where the room-finder quiz and stylist chat help shoppers build a room, not just buy a piece." },
+    { keys: ["game", "gaming", "controller", "console", "esports", "streamer", "streaming gear"], slug: "games", text: "PIXELFORGE is the one — a dark neon gaming store with a setup-finder quiz and gear chatbot that recommends by platform and play style." },
     { keys: ["fashion", "cloth", "dress", "boutique", "apparel", "shoes", "bag"], slug: "fashion", text: "For fashion, start with VELORA — editorial, premium, with a stylist chatbot that helps shoppers pick sizes and occasions." },
     { keys: ["skin", "beauty", "cosmetic", "makeup", "serum", "glow"], slug: "beauty", text: "LUMIA Skin is your match — a clinical-luxe skincare store where the skin quiz builds each customer a personalised ritual." },
-    { keys: ["candle", "fragrance", "home", "diffuser", "gift", "decor"], slug: "candles", text: "Ember & Oak fits perfectly — warm, giftable home fragrance with a scent finder and subscription club." },
+    { keys: ["candle", "fragrance", "diffuser", "gift"], slug: "candles", text: "Ember & Oak fits perfectly — warm, giftable home fragrance with a scent finder and subscription club." },
     { keys: ["jewel", "ring", "necklace", "gold", "watch", "diamond"], slug: "jewellery", text: "AURELLE is the one — dark luxury jewellery with a gift finder and concierge chat for sizing and engraving." },
     { keys: ["hair", "wig"], soon: "Hair & Wigs", text: "A Hair & Wigs concept is in production (shade/length selector + video reviews). Adams can build yours in that direction now — want me to take your details?" },
     { keys: ["supplement", "vitamin", "wellness", "protein"], soon: "Supplements & Wellness", text: "Supplements & Wellness is coming to the showcase with a goal quiz and subscribe & save. Yours doesn't have to wait for it though." },
@@ -255,7 +270,7 @@
         if (s > best) { best = s; hit = m; }
       });
       if (!hit) {
-        addMsg("I can match you to a design direction. What do you sell — or tap a suggestion below. Live now: fashion (VELORA), skincare (LUMIA), candles & home (Ember & Oak), jewellery (AURELLE).");
+        addMsg("I can match you to a design direction. What do you sell — or tap a suggestion below. Live now: fashion (VELORA), skincare (LUMIA), candles (Ember & Oak), jewellery (AURELLE), streetwear (KOVA Studio), home decor (Haven & Hue) and gaming (PIXELFORGE).");
         return;
       }
       var html = esc(hit.text);
@@ -270,7 +285,7 @@
     }, 700 + Math.random() * 500);
   }
   function bindChat() {
-    var chips = ["I sell fashion", "I sell skincare", "I sell candles & gifts", "I sell jewellery", "How much does it cost?"];
+    var chips = ["I sell clothing", "I sell home decor", "I sell games & gear", "I sell skincare", "How much does it cost?"];
     $("#chat-chips").innerHTML = chips.map(function (c) { return '<button type="button">' + esc(c) + "</button>"; }).join("");
     $$("#chat-chips button").forEach(function (b) {
       b.addEventListener("click", function () { addMsg(b.textContent, "user"); botReply(b.textContent); });

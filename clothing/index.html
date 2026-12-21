@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOVA Studio — Unisex Streetwear | Concept design</title>
+<meta name="description" content="KOVA Studio is a unisex streetwear label: heavyweight hoodies, graphic tees, cargos and wide-leg denim in limited six-week drops. Free UK delivery over £75, 45-day returns. Concept design by Adams Oluwatimilehin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/engine.css">
+<style>
+:root{
+  --bg:#f4f4ef; --surface:#e9e9e0; --ink:#0d0d0d; --muted:#5c5c55;
+  --accent:#c6f52e; --accent-ink:#0d0d0d; --line:rgba(13,13,13,.18);
+  --font-display:"Archivo",system-ui,sans-serif;
+  --font-body:"Space Grotesk",system-ui,sans-serif;
+  --radius:6px; --btn-radius:4px;
+}
+h1,h2,h3,.display{font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
+.btn{text-transform:uppercase;letter-spacing:.1em;font-size:.82rem;font-weight:700;padding:1rem 1.9rem;border-width:2px}
+.btn.ghost{border-color:var(--ink)}
+.eyebrow{color:var(--ink);font-weight:700}
+.eyebrow::before{content:"■ ";color:#8fbf00}
+.announce{background:#0d0d0d;color:#c6f52e;letter-spacing:.18em;font-size:.72rem;font-weight:700}
+.nav{background:rgba(244,244,239,.92)}
+.logo{font-weight:900;font-size:1.65rem;letter-spacing:.02em}
+.logo small{letter-spacing:.42em}
+.logo em{font-style:normal;background:#c6f52e;padding:0 .18em}
+.nav-links{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:600}
+.icon-btn{border-radius:4px;border-width:2px;font-weight:700}
+.cart-count{background:#0d0d0d;color:#c6f52e}
+.chip{border-radius:4px;border-width:2px;text-transform:uppercase;letter-spacing:.1em;font-size:.74rem;font-weight:700}
+.chip.active{background:#0d0d0d;color:#c6f52e;border-color:#0d0d0d}
+.shop-tools input,.shop-tools select{border-radius:4px;border-width:2px;background:#fff;font-weight:500}
+.badge{border-radius:3px;background:#0d0d0d;color:#c6f52e}
+.card-media{border:2px solid #0d0d0d}
+.card-cat{font-weight:700;color:#0d0d0d}
+.card-name{font-family:var(--font-display);text-transform:uppercase;font-size:.98rem;font-weight:800}
+.card-add{border-radius:4px;border-width:2px;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;font-weight:700}
+.card-add:hover{background:#0d0d0d;color:#c6f52e;border-color:#0d0d0d}
+.quick{border-radius:4px;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem}
+.review{border-radius:6px;border:2px solid #0d0d0d;background:#fff;box-shadow:6px 6px 0 #0d0d0d}
+.review p{font-size:1.02rem;font-weight:500}
+.faq-q{text-transform:uppercase;font-family:var(--font-display);font-size:.95rem;font-weight:800}
+.newsletter{background:#0d0d0d;color:#f4f4ef;border:none}
+.newsletter .eyebrow{color:#c6f52e}
+.newsletter input{border-radius:4px;border:2px solid #f4f4ef;background:transparent;color:#f4f4ef}
+.newsletter input::placeholder{color:rgba(244,244,239,.55)}
+.newsletter .form-note{color:#c6f52e}
+footer{background:#0d0d0d;color:#f4f4ef;border:none}
+footer .logo{color:#f4f4ef}
+footer li{color:rgba(244,244,239,.65)}
+footer li a:hover{color:#c6f52e}
+.foot-bottom{border-top-color:rgba(244,244,239,.2);color:rgba(244,244,239,.6)}
+.chat-fab{background:#0d0d0d;color:#c6f52e}
+.chat-head{background:#0d0d0d;color:#c6f52e}
+.ship-bar i{background:#8fbf00}
+
+/* Hero — black slab, graffiti energy, outlined type */
+.hero{background:#0d0d0d;color:#f4f4ef;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.08fr .92fr;align-items:stretch;min-height:88vh}
+.hero-copy{padding:4.6rem 2rem 4.6rem 4vw;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.hero-copy .eyebrow{color:#c6f52e}
+.hero h1{font-size:clamp(3.4rem,8.2vw,7.4rem);line-height:.9;font-weight:900;margin:1.3rem 0 1.5rem}
+.hero h1 .outline{display:block;color:transparent;-webkit-text-stroke:2.5px #f4f4ef}
+.hero h1 .volt{background:#c6f52e;color:#0d0d0d;padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero-copy p{color:rgba(244,244,239,.72);font-size:1.1rem;max-width:470px;margin-bottom:2.2rem}
+.hero-ctas{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+.btn.volt{background:#c6f52e;color:#0d0d0d;border-color:#c6f52e}
+.btn.ghost-light{background:transparent;color:#f4f4ef;border-color:rgba(244,244,239,.55)}
+.hero-meta{display:flex;gap:2.2rem;margin-top:3rem;flex-wrap:wrap;border-top:1px solid rgba(244,244,239,.22);padding-top:1.6rem}
+.hero-meta div b{font-family:var(--font-display);font-size:1.55rem;font-weight:900;display:block;line-height:1;color:#c6f52e}
+.hero-meta div span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,244,239,.6)}
+.hero-media{position:relative;min-height:560px}
+.hero-media img.main{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.08) contrast(1.05)}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d0d0d 0%,transparent 22%)}
+.hero-media .sticker{position:absolute;left:1.6rem;bottom:2rem;z-index:3;background:#c6f52e;color:#0d0d0d;font-family:var(--font-display);font-weight:900;text-transform:uppercase;padding:.9rem 1.2rem;transform:rotate(-3deg);box-shadow:7px 7px 0 #0d0d0d;max-width:270px}
+.hero-media .sticker b{font-size:1.3rem;display:block;line-height:1}
+.hero-media .sticker span{font-size:.78rem;font-weight:600;letter-spacing:.04em}
+.hero-media .vertical{position:absolute;right:1.1rem;top:2rem;writing-mode:vertical-rl;letter-spacing:.42em;text-transform:uppercase;font-size:.68rem;font-weight:700;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.6);z-index:3}
+
+/* Ticker */
+.marquee{background:#c6f52e;color:#0d0d0d;overflow:hidden;padding:.8rem 0;border-block:2px solid #0d0d0d}
+.marquee-track{display:flex;gap:3rem;width:max-content;animation:scroll 24s linear infinite;font-family:var(--font-display);font-weight:900;text-transform:uppercase;font-size:1.05rem;white-space:nowrap}
+.marquee-track span{display:flex;gap:3rem;align-items:center}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* Collections — offset lookbook tiles */
+.collections{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.3rem;align-items:start}
+.col-card{position:relative;display:block;overflow:hidden;border:2px solid #0d0d0d;background:var(--surface);box-shadow:8px 8px 0 #0d0d0d;transition:transform .25s ease,box-shadow .25s ease}
+.col-card:hover{transform:translate(-3px,-3px);box-shadow:12px 12px 0 #0d0d0d}
+.col-card img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.col-card:hover img{transform:scale(1.06)}
+.col-card.a{aspect-ratio:3/3.9}
+.col-card.b{aspect-ratio:3/3.9;margin-top:3rem}
+.col-card.c{aspect-ratio:3/3.9;margin-top:1.5rem}
+.col-label{position:absolute;left:0;right:0;bottom:0;padding:3rem 1.3rem 1.2rem;background:linear-gradient(transparent,rgba(5,5,5,.85));color:#f4f4ef}
+.col-label small{letter-spacing:.26em;text-transform:uppercase;font-size:.66rem;font-weight:700;color:#c6f52e}
+.col-label h3{font-size:1.9rem;line-height:1;margin:.25rem 0 .4rem}
+.col-label span{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid #c6f52e;padding-bottom:2px}
+
+/* Editorial / story */
+.editorial{background:#0d0d0d;color:#f4f4ef}
+.editorial .eyebrow{color:#c6f52e}
+.editorial-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5.5rem);align-items:center}
+.ed-images{position:relative;padding-bottom:3.5rem}
+.ed-images img.big{width:80%;aspect-ratio:3/3.7;object-fit:cover;border:2px solid #f4f4ef}
+.ed-images img.small{position:absolute;right:0;bottom:0;width:54%;aspect-ratio:3/3.3;object-fit:cover;border:2px solid #0d0d0d;outline:2px solid #c6f52e}
+.editorial h2{font-size:clamp(2.4rem,5vw,4.1rem);line-height:.95;margin:1rem 0 1.3rem;font-weight:900}
+.editorial h2 em{font-style:normal;color:#c6f52e}
+.editorial p{color:rgba(244,244,239,.72);font-size:1.05rem;margin-bottom:1.1rem;max-width:520px}
+.ed-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;border-top:1px solid rgba(244,244,239,.22);padding-top:1.8rem;margin:2rem 0 2.3rem}
+.ed-stats b{font-family:var(--font-display);font-size:2.1rem;font-weight:900;display:block;line-height:1;color:#c6f52e}
+.ed-stats span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,244,239,.6)}
+
+/* Quiz banner */
+.quiz-banner{background:#c6f52e;color:#0d0d0d;border:2px solid #0d0d0d;box-shadow:10px 10px 0 #0d0d0d;padding:clamp(2.2rem,5vw,3.8rem);display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:center}
+.quiz-banner .eyebrow::before{color:#0d0d0d}
+.quiz-banner h2{font-size:clamp(2rem,4.6vw,3.4rem);margin:.7rem 0 .8rem;font-weight:900}
+.quiz-banner p{color:rgba(13,13,13,.75);font-weight:500;max-width:520px}
+.quiz-banner .btn{background:#0d0d0d;color:#c6f52e;border-color:#0d0d0d}
+.quiz-banner .side .num{font-family:var(--font-display);font-size:4.8rem;font-weight:900;line-height:.9;display:block}
+.quiz-banner .side span{font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;display:block;margin:.5rem 0 1.4rem}
+
+.shop-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap}
+.newsletter h2{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:900}
+.newsletter h2 em{font-style:normal;color:#c6f52e}
+footer .logo{font-size:2rem}
+.trustbar{background:#fff}
+.trustbar b{text-transform:uppercase;font-family:var(--font-display);font-size:.85rem}
+
+@media(max-width:980px){
+  .hero-in{grid-template-columns:1fr;min-height:0}
+  .hero-copy{padding:3.4rem 4vw 2.6rem}
+  .hero h1{font-size:clamp(3rem,14vw,4.8rem)}
+  .hero-media{min-height:460px}
+  .hero-media::after{background:linear-gradient(180deg,#0d0d0d 0%,transparent 20%)}
+  .collections{grid-template-columns:1fr 1fr}
+  .col-card.a{grid-column:1/-1;aspect-ratio:16/10}
+  .col-card.b,.col-card.c{margin-top:0;aspect-ratio:3/3.8}
+  .editorial-grid{grid-template-columns:1fr}
+  .quiz-banner{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .hero-meta{gap:1.3rem}
+  .collections{grid-template-columns:1fr}
+  .col-card.a,.col-card.b,.col-card.c{aspect-ratio:4/4.2}
+  .ed-stats{gap:.8rem}
+  .ed-stats b{font-size:1.6rem}
+  .shop-tools input{min-width:0;flex:1}
+  .shop-tools{width:100%}
+}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+</style>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23c6f52e'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%23111111' font-family='Georgia'>K</text></svg>">
+</head>
+<body>
+
+<div class="announce">Drop 07 is live — free UK delivery over £75 · 45-day returns · No restocks</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#">Kova<em>Studio</em><small>Unisex streetwear</small></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#shop">Shop the drop</a>
+      <a href="#collections">Collections</a>
+      <a href="#editorial">Lookbook</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="icon-btn" href="#shop" aria-label="Search the drop">⌕</a>
+      <button class="icon-btn" data-open-chat aria-label="Account and help — chat with Kai">◉</button>
+      <button class="icon-btn" data-cart-open aria-label="Open your bag">🛍<span class="cart-count"></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow">Drop 07 — Six weeks only</p>
+        <h1>Wear it<span class="outline">Loud.</span><span class="volt">Own it.</span></h1>
+        <p>KOVA Studio makes unisex streetwear in heavyweight fabrics and limited runs — hoodies, cargos, wide-leg denim and graphic tees, dropped every six weeks and never restocked.</p>
+        <div class="hero-ctas">
+          <a class="btn volt" href="#shop">Shop Drop 07</a>
+          <button class="btn ghost-light" data-open-quiz>Take the Drop Finder</button>
+        </div>
+        <div class="hero-meta">
+          <div><b>4.8★</b><span>9,400+ reviews</span></div>
+          <div><b>45 days</b><span>Free returns</span></div>
+          <div><b>£75+</b><span>Free UK delivery</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img class="main" src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?q=80&w=1200&auto=format&fit=crop" alt="Streetwear look in front of a graffiti wall — KOVA Studio Drop 07">
+        <span class="vertical">Kova Studio — Drop 07</span>
+        <div class="sticker">
+          <b>Drop 07 live</b>
+          <span>12 pieces. Small runs. When it's gone, it's gone.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Heavyweight fleece ✦ Unisex XS–XL ✦ Free delivery over £75 ✦ 45-day returns ✦ No restocks, ever ✦</span>
+      <span>Heavyweight fleece ✦ Unisex XS–XL ✦ Free delivery over £75 ✦ 45-day returns ✦ No restocks, ever ✦</span>
+    </div>
+  </div>
+
+  <!-- Collections -->
+  <section class="section" id="collections">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Collections</p>
+        <h2>Pick your lane</h2>
+        <p>Three ways into Drop 07 — layers that end the cold debate, tees with actual weight to them, and bottoms built to move.</p>
+      </div>
+      <div class="collections">
+        <a class="col-card a reveal" href="#shop" data-shop-cat="Outerwear">
+          <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?q=80&w=1000&auto=format&fit=crop" alt="Outerwear collection — jacket look against a brick wall">
+          <div class="col-label"><small>Layers</small><h3>Outerwear</h3><span>Shop outerwear →</span></div>
+        </a>
+        <a class="col-card b reveal" href="#shop" data-shop-cat="Tees">
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=700&auto=format&fit=crop" alt="Tees collection — heavyweight tees on a rail">
+          <div class="col-label"><small>240gsm minimum</small><h3>Tees</h3><span>Shop tees →</span></div>
+        </a>
+        <a class="col-card c reveal" href="#shop" data-shop-cat="Bottoms">
+          <img src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?q=80&w=700&auto=format&fit=crop" alt="Bottoms collection — denim on a rail">
+          <div class="col-label"><small>Cargos &amp; denim</small><h3>Bottoms</h3><span>Shop bottoms →</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section class="section" id="shop" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="section-head shop-head reveal">
+        <div>
+          <p class="eyebrow">Drop 07</p>
+          <h2>Twelve pieces. No filler.</h2>
+          <p>Filter by category, search a fit or a fabric, and hit quick view for sizing notes from the studio.</p>
+        </div>
+        <button class="btn want-like-this" data-design="KOVA Studio — Clothing design">I want something like this</button>
+      </div>
+      <div class="shop-controls">
+        <div class="chips" id="filter-bar"></div>
+        <div class="shop-tools">
+          <input id="search-input" type="search" placeholder="Search hoodies, cargos…" aria-label="Search products">
+          <select id="sort-select" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Top rated</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="product-grid"></div>
+    </div>
+  </section>
+
+  <div class="trustbar">
+    <div class="wrap">
+      <div><b>Tracked delivery</b><span>Free over £75 · 2–3 working days</span></div>
+      <div><b>45-day returns</b><span>Free &amp; no interrogation</span></div>
+      <div><b>Secure payment</b><span>Cards, Apple Pay &amp; Klarna</span></div>
+      <div><b>Fit chat</b><span>Ask Kai about sizing &amp; drops</span></div>
+    </div>
+  </div>
+
+  <!-- Editorial / lookbook -->
+  <section class="section editorial" id="editorial">
+    <div class="wrap editorial-grid">
+      <div class="ed-images reveal">
+        <img class="big" src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=900&auto=format&fit=crop" alt="KOVA lookbook — graphic tee and jacket against a teal wall">
+        <img class="small" src="https://images.unsplash.com/photo-1488161628813-04466f872be2?q=80&w=700&auto=format&fit=crop" alt="KOVA lookbook — layered streetwear look">
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">The Kova Way</p>
+        <h2>Small drops.<br><em>Heavy</em> fabric.</h2>
+        <p>Most streetwear is a logo on a thin tee. We do the opposite: 450gsm fleece, rigid denim, collars that keep their shape — then we print the logo small. Twelve pieces every six weeks, graded unisex on real bodies, gone when they're gone.</p>
+        <p>Not sure on fit? Kai in the chat sizes people in about thirty seconds, and returns are free for 45 days if we get it wrong.</p>
+        <div class="ed-stats">
+          <div><b>450gsm</b><span>Hoodie fleece</span></div>
+          <div><b>6 wks</b><span>Between drops</span></div>
+          <div><b>0</b><span>Restocks, ever</span></div>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <a class="btn volt" href="#shop">Shop the drop</a>
+          <button class="btn ghost-light want-like-this" data-design="KOVA Studio — Clothing design">I want something like this</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiz -->
+  <section class="section">
+    <div class="wrap">
+      <div class="quiz-banner reveal">
+        <div>
+          <p class="eyebrow">Drop Finder</p>
+          <h2>Can't pick a fit?</h2>
+          <p>Answer four quick questions about your energy, palette and fit — we'll pull three pieces from Drop 07 that work as a full look, not just solo.</p>
+        </div>
+        <div class="side">
+          <span class="num">4</span>
+          <span>Questions · 60 seconds</span>
+          <button class="btn" data-open-quiz>Find my fit →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" id="reviews" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">From the group chat</p>
+        <h2>Worn loud, rated higher</h2>
+        <p>4.8 average across 9,400+ verified reviews.</p>
+      </div>
+      <div class="reviews" id="reviews-grid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="padding-top:1rem">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Before you cop</p>
+        <h2>Sizing, drops &amp; returns</h2>
+      </div>
+      <div class="faq" id="faq-list"></div>
+      <div style="text-align:center;margin-top:2.6rem">
+        <button class="btn want-like-this" data-design="KOVA Studio — Clothing design">I want something like this</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section newsletter">
+    <div class="wrap reveal">
+      <p class="eyebrow">Early access list</p>
+      <h2>Drops sell out. <em>Lists don't.</em></h2>
+      <p style="color:rgba(244,244,239,.7);max-width:520px;margin:.8rem auto 0">One email per drop, 24 hours before everyone else — plus 10% off your first order. That's the whole deal.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email address" aria-label="Email address" required>
+        <button class="btn volt" type="submit">Get early access</button>
+      </form>
+      <p class="form-note"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#">Kova<em>Studio</em></a>
+        <p style="color:rgba(244,244,239,.65);margin-top:1rem;max-width:300px">Unisex streetwear in heavyweight fabrics, dropped every six weeks and never restocked.</p>
+        <button class="btn small volt want-like-this" data-design="KOVA Studio — Clothing design" style="margin-top:1.3rem">I want something like this</button>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#shop" data-shop-cat="Hoodies">Hoodies</a></li>
+          <li><a href="#shop" data-shop-cat="Tees">Tees</a></li>
+          <li><a href="#shop" data-shop-cat="Bottoms">Bottoms</a></li>
+          <li><a href="#shop">All of Drop 07</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#faq">Sizing &amp; fit</a></li>
+          <li><a href="#faq">Delivery &amp; returns</a></li>
+          <li><a href="#faq">How drops work</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kova</h4>
+        <ul>
+          <li><a href="#editorial">The Kova way</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#shop">Drop Finder</a></li>
+          <li><a href="#faq">Fabric &amp; care</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© KOVA Studio — Unisex streetwear. Prices in GBP.</span>
+      <span class="concept-note">Concept design by Adams Oluwatimilehin</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/config.js"></script>
+<script src="data.js"></script>
+<script src="../assets/js/engine.js"></script>
+<script>StoreEngine.init(BRAND);</script>
+</body>
+</html>
