@@ -88,8 +88,6 @@ window.BRAND = {
       desc: "Deep, feather-wrapped cushions in a warm oatmeal weave, on slim solid-oak legs. The sofa you plan the whole room around — and nap on by accident.",
       details: "W212 × D98 × H84cm · stain-resistant woven fabric · removable, washable covers · 60-day home trial",
       badge: "Bestseller",
-      rating: 4.9,
-      reviews: 842,
       variants: { label: "Colour", options: ["Oatmeal", "Olive", "Clay"] },
       tags: ["living", "warm", "calm", "classic", "cosy"]
     },
@@ -102,8 +100,6 @@ window.BRAND = {
       desc: "A sculptural reading chair in nubby ivory bouclé with a gently curved back that hugs rather than perches. Made for the corner by the window.",
       details: "W78 × D82 × H76cm · bouclé upholstery · solid beech frame · 60-day home trial",
       badge: "New in",
-      rating: 4.8,
-      reviews: 317,
       variants: { label: "Colour", options: ["Ivory", "Sand", "Sage"] },
       tags: ["living", "calm", "modern", "statement", "cosy"]
     },
@@ -116,8 +112,6 @@ window.BRAND = {
       img: "https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=900&auto=format&fit=crop",
       desc: "Solid European oak with softly rounded edges and a lower shelf for books you actually read. Finished in natural oil so the grain does the talking.",
       details: "L120 × W60 × H40cm · solid European oak · natural oil finish · assembles in 10 minutes",
-      rating: 4.8,
-      reviews: 264,
       variants: { label: "Finish", options: ["Natural oak", "Smoked oak", "Walnut stain"] },
       tags: ["living", "natural", "warm", "classic", "minimal"]
     },
@@ -130,8 +124,6 @@ window.BRAND = {
       desc: "Brushed brass with a linen drum shade that turns harsh light into evening. Dimmable, warm, and heavy enough to feel like it means it.",
       details: "H52cm · brushed brass & linen shade · dimmable, 2700K bulb included · fabric-wrapped cable",
       badge: "Bestseller",
-      rating: 4.9,
-      reviews: 593,
       variants: { label: "Finish", options: ["Brushed brass", "Antique bronze", "Matte black"] },
       tags: ["living", "bedroom", "warm", "classic", "cosy"]
     },
@@ -145,8 +137,6 @@ window.BRAND = {
       desc: "A cluster of warm glass globes on brass drops — part light, part sculpture. Hang it low over a dining table or reading corner and watch the room gather under it.",
       details: "Adjustable drop 60–150cm · hand-blown glass globes · dimmable · professional fitting recommended",
       badge: "Statement piece",
-      rating: 4.7,
-      reviews: 188,
       variants: { label: "Size", options: ["3-globe", "5-globe", "7-globe"] },
       tags: ["living", "modern", "statement", "bright", "warm"]
     },
@@ -158,8 +148,6 @@ window.BRAND = {
       img: "https://images.unsplash.com/photo-1600166898405-da9535204843?q=80&w=900&auto=format&fit=crop",
       desc: "Hand-loomed wool in a warm ivory and clay pattern that hides everyday life gracefully. Flatweave, so doors glide over it and chairs don't wobble.",
       details: "100% New Zealand wool · hand-loomed · rug pad recommended · naturally stain-resistant",
-      rating: 4.8,
-      reviews: 421,
       variants: { label: "Size", options: ["160 × 230cm", "200 × 290cm", "250 × 350cm"] },
       tags: ["living", "warm", "natural", "cosy", "classic"]
     },
@@ -173,8 +161,6 @@ window.BRAND = {
       desc: "Four stonewashed linen cushions in clay, olive, oatmeal and cream — the fastest way to make a sofa look styled rather than sat on.",
       details: "Set of 4 · 50 × 50cm · feather-blend inserts included · removable covers, wash at 40°",
       badge: "Gift pick",
-      rating: 4.8,
-      reviews: 706,
       variants: { label: "Palette", options: ["Clay & olive", "All neutrals", "Sage & cream"] },
       tags: ["living", "bedroom", "warm", "cosy", "natural"]
     },
@@ -188,8 +174,6 @@ window.BRAND = {
       desc: "Stonewashed European flax that breathes in summer, insulates in winter and gets softer with every wash. Hotel calm, at home.",
       details: "100% European flax linen · duvet cover + 2 pillowcases · OEKO-TEX® certified",
       badge: "Bestseller",
-      rating: 4.9,
-      reviews: 958,
       variants: { label: "Size", options: ["Double", "King", "Super King"] },
       tags: ["bedroom", "calm", "natural", "minimal", "cosy"]
     },
@@ -201,8 +185,6 @@ window.BRAND = {
       img: "https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=900&auto=format&fit=crop",
       desc: "A full-length arch in brushed brass that bounces light into the darkest corners. Hang it, or lean it for that relaxed magazine look.",
       details: "H170 × W70cm · brushed brass frame · safety-backed glass · wall fixings included",
-      rating: 4.9,
-      reviews: 374,
       variants: { label: "Finish", options: ["Brushed brass", "Matte black", "Antique bronze"] },
       tags: ["living", "bedroom", "bright", "classic", "statement", "small-space"]
     },
@@ -215,8 +197,6 @@ window.BRAND = {
       desc: "Hand-thrown stoneware with a reactive clay glaze — no two exactly alike. Beautiful with branches, dried grasses, or absolutely nothing in it.",
       details: "H32cm · hand-thrown stoneware · watertight glaze · each piece unique",
       badge: "Gift pick",
-      rating: 4.7,
-      reviews: 512,
       variants: { label: "Colour", options: ["Clay", "Cream", "Olive"] },
       tags: ["living", "natural", "warm", "minimal", "classic"]
     },
@@ -229,8 +209,6 @@ window.BRAND = {
       img: "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?q=80&w=900&auto=format&fit=crop",
       desc: "Six warm abstract prints in oak frames, curated to hang together so you don't have to agonise over the arrangement. Template included.",
       details: "Set of 6 framed prints · solid oak frames · hanging template & fixings included",
-      rating: 4.6,
-      reviews: 229,
       variants: { label: "Palette", options: ["Warm neutrals", "Olive & clay", "Monochrome"] },
       tags: ["living", "modern", "warm", "statement", "minimal"]
     },
@@ -242,8 +220,6 @@ window.BRAND = {
       img: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=900&auto=format&fit=crop",
       desc: "A generous hand-finished terracotta planter on oak feet — sized for a fiddle-leaf fig, an olive tree, or the plant you're determined to keep alive this time.",
       details: "Ø38 × H45cm with stand · drainage hole & saucer · indoor use",
-      rating: 4.7,
-      reviews: 341,
       variants: { label: "Colour", options: ["Terracotta", "Cream", "Olive"] },
       tags: ["living", "natural", "bright", "warm", "classic"]
     }
@@ -293,22 +269,16 @@ window.BRAND = {
   },
   reviews: [
     {
-      stars: 5,
       text: "The Haven sofa survived our 60-day trial in about six days — we stopped pretending we might send it back. Delivery team carried it up two flights, assembled it, and the oatmeal fabric has already survived a toddler and a glass of red.",
-      name: "Charlotte E.",
-      meta: "Verified buyer · Bristol"
+      name: "Sample testimonial", meta: "For this concept design"
     },
     {
-      stars: 5,
       text: "Maya's free consultation saved me from ordering a rug two sizes too small. The Atlas in 200 × 290 pulled the whole living room together, and the brass lamp makes evenings feel like a boutique hotel.",
-      name: "Daniel O.",
-      meta: "Room consultation client · Leeds"
+      name: "Sample testimonial", meta: "For this concept design"
     },
     {
-      stars: 5,
       text: "Bought the linen bedding and cushion set for our spare room and guests keep asking where they're from. Washed three times already and somehow softer each time. This is my third Haven & Hue order.",
-      name: "Amara S.",
-      meta: "Verified buyer · London"
+      name: "Sample testimonial", meta: "For this concept design"
     }
   ],
   faqs: [

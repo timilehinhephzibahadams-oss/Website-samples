@@ -136,7 +136,7 @@ footer .logo{font-size:1.5rem}
 .editorial h2{font-size:clamp(2rem,4.6vw,3.4rem);margin:1rem 0 1.3rem}
 .editorial h2 .grad{background:linear-gradient(92deg,var(--accent),var(--violet-2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .editorial p{color:#c9cef2;font-size:1.05rem;margin-bottom:1.1rem;max-width:520px}
-.ed-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;border-top:1px solid var(--line);padding-top:1.8rem;margin:2rem 0 2.3rem}
+.ed-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;border-top:1px solid var(--line);padding-top:1.8rem;margin:2rem 0 2.3rem}
 .ed-stats b{font-family:var(--font-display);font-size:1.9rem;display:block;color:var(--accent)}
 .ed-stats span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 
@@ -166,6 +166,8 @@ footer .logo{font-size:1.5rem}
   .shop-tools input{min-width:0;flex:1}
 }
 @media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
+/* Sample concept: no fictional ratings shown */
+.stars{display:none !important}
 </style>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23070812'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%2322d3ee' font-family='Georgia'>P</text></svg>">
 </head>
@@ -180,7 +182,7 @@ footer .logo{font-size:1.5rem}
       <a href="#shop">Shop</a>
       <a href="#collections">Collections</a>
       <a href="#editorial">The Forge</a>
-      <a href="#reviews">Reviews</a>
+      <a href="#reviews">Sample reviews</a>
       <a href="#faq">FAQ</a>
     </nav>
     <div class="nav-actions">
@@ -203,7 +205,6 @@ footer .logo{font-size:1.5rem}
         <button class="btn violet" data-open-quiz>Take the Setup Finder</button>
       </div>
       <div class="hero-meta">
-        <div><b>4.9★</b><span>18,400+ reviews</span></div>
         <div><b>£60+</b><span>Free UK delivery</span></div>
         <div><b>2 years</b><span>Warranty as standard</span></div>
       </div>
@@ -261,7 +262,6 @@ footer .logo{font-size:1.5rem}
             <option value="featured">Featured</option>
             <option value="price-asc">Price: low to high</option>
             <option value="price-desc">Price: high to low</option>
-            <option value="rating">Top rated</option>
             <option value="name">Name A–Z</option>
           </select>
         </div>
@@ -293,7 +293,6 @@ footer .logo{font-size:1.5rem}
         <p>And when you're not sure what to upgrade first, Nova — our gear specialist in the chat — will plan your setup in phases around your budget, not ours.</p>
         <div class="ed-stats">
           <div><b>200 hrs</b><span>Ranked testing</span></div>
-          <div><b>18.4k</b><span>Verified reviews</span></div>
           <div><b>2 yrs</b><span>Warranty standard</span></div>
         </div>
         <div style="display:flex;gap:.8rem;flex-wrap:wrap">
@@ -326,9 +325,9 @@ footer .logo{font-size:1.5rem}
   <section class="section" id="reviews" style="padding-top:1rem">
     <div class="wrap">
       <div class="section-head center reveal">
-        <p class="eyebrow">From the lobby</p>
-        <h2>Players rate the Forge</h2>
-        <p>4.9 average across 18,400+ verified reviews.</p>
+        <p class="eyebrow">Sample reviews</p>
+        <h2>Sample testimonials</h2>
+        <p>Sample testimonials for this concept</p>
       </div>
       <div class="reviews" id="reviews-grid"></div>
     </div>
@@ -388,7 +387,7 @@ footer .logo{font-size:1.5rem}
           <li><a href="#faq">Compatibility</a></li>
           <li><a href="#faq">Delivery &amp; returns</a></li>
           <li><a href="#faq">Warranty</a></li>
-          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#reviews">Sample reviews</a></li>
         </ul>
       </div>
       <div>

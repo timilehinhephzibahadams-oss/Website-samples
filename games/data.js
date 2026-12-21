@@ -74,7 +74,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?q=80&w=900&auto=format&fit=crop",
       desc: "Hall-effect sticks that never drift, remappable back paddles and tri-mode wireless for PC, console and mobile. Built for ranked, priced for everyone.",
       details: "Hall-effect sticks · 2.4GHz / Bluetooth / USB-C · 40-hour battery · 2-year warranty",
-      badge: "Bestseller", rating: 4.9, reviews: 2314,
+      badge: "Bestseller",
       variants: { label: "Colour", options: ["Void Black", "Ultraviolet", "Arctic White"] },
       tags: ["competitive", "console", "setup"]
     },
@@ -83,7 +83,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?q=80&w=900&auto=format&fit=crop",
       desc: "Hear the footsteps before they hear you. 50mm drivers tuned for positional audio, a detachable broadcast mic and 80 hours between charges.",
       details: "50mm drivers · Spatial audio · Detachable mic · 80-hour battery",
-      badge: "Bestseller", rating: 4.8, reviews: 1876,
+      badge: "Bestseller",
       variants: { label: "Colour", options: ["Void Black", "Nebula Violet", "Arctic White"] },
       tags: ["competitive", "immersive", "streaming"]
     },
@@ -92,7 +92,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?q=80&w=900&auto=format&fit=crop",
       desc: "A gasket-mounted 75% board with a CNC aluminium case, hot-swappable switches and south-facing RGB that makes every keycap glow.",
       details: "Hot-swappable · Tri-mode wireless · PBT keycaps · Gasket mount",
-      badge: "New", rating: 4.9, reviews: 964,
+      badge: "New",
       variants: { label: "Switch type", options: ["Linear", "Tactile", "Clicky"] },
       tags: ["competitive", "setup", "creator"]
     },
@@ -101,7 +101,6 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1527814050087-3793815479db?q=80&w=900&auto=format&fit=crop",
       desc: "49 grams, a 26K DPI sensor and 8K polling. The Phantom disappears in your hand so only the flick shot remains.",
       details: "49g ultralight shell · 26K DPI optical sensor · 8K polling · 90-hour battery",
-      rating: 4.7, reviews: 1203,
       variants: { label: "Colour", options: ["Void Black", "Arctic White", "Ultraviolet"] },
       tags: ["competitive", "setup"]
     },
@@ -110,7 +109,6 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?q=80&w=900&auto=format&fit=crop",
       desc: "Bias lighting that kills screen glare and eye strain in one bar. Auto-dimming, USB-C powered, and it makes any desk look instantly deliberate.",
       details: "Asymmetric light, zero screen glare · Auto-dimming · USB-C",
-      rating: 4.8, reviews: 743,
       variants: { label: "Size", options: ["40cm", "50cm"] },
       tags: ["setup", "immersive", "creator"]
     },
@@ -119,7 +117,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1598550476439-6847785fcea6?q=80&w=900&auto=format&fit=crop",
       desc: "Cold-cure foam that holds its shape for years, adjustable lumbar, 4D armrests and a 165° recline. Your back's new main character.",
       details: "Cold-cure foam · Adjustable lumbar · 4D armrests · 5-year frame warranty",
-      badge: "Save £80", rating: 4.8, reviews: 658,
+      badge: "Save £80",
       variants: { label: "Colour", options: ["Void Black / Violet", "Void Black / Cyan", "Stealth Grey"] },
       tags: ["setup", "comfort", "immersive"]
     },
@@ -128,7 +126,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?q=80&w=900&auto=format&fit=crop",
       desc: "Your whole library, anywhere. A 7-inch 120Hz display, Hall-effect sticks and cloud streaming in a shell that actually fits a jacket pocket.",
       details: "7-inch 120Hz display · Hall-effect sticks · Up to 8-hour battery",
-      badge: "New", rating: 4.9, reviews: 512,
+      badge: "New",
       variants: { label: "Storage", options: ["256GB", "512GB"] },
       tags: ["portable", "console", "immersive"]
     },
@@ -137,7 +135,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=900&auto=format&fit=crop",
       desc: "The synthwave street-racer everyone's clipping, in a collector's box with steelbook, art book and in-game Neon Pass. Choose your platform.",
       details: "Steelbook + art book · Neon Pass DLC included · PEGI 12",
-      badge: "Limited", rating: 4.9, reviews: 431,
+      badge: "Limited",
       variants: { label: "Platform", options: ["PC", "PlayStation", "Xbox", "Nintendo Switch"] },
       tags: ["immersive", "console", "collector"]
     },
@@ -146,7 +144,6 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=900&auto=format&fit=crop",
       desc: "Snap-together light panels that sync to your game, music or stream alerts. The fastest way to make a setup look like the ones on your feed.",
       details: "16M colours · Music & screen sync · App + voice control",
-      rating: 4.7, reviews: 889,
       variants: { label: "Pack size", options: ["6 panels", "9 panels", "12 panels"] },
       tags: ["setup", "immersive", "streaming", "creator"]
     },
@@ -155,7 +152,6 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1587831990711-23ca6441447b?q=80&w=900&auto=format&fit=crop",
       desc: "A desk-wide micro-weave surface with stitched RGB edges and a non-slip base. Consistent glide from first flick to final circle.",
       details: "Micro-weave cloth · Stitched RGB edge · Non-slip rubber base",
-      rating: 4.6, reviews: 1027,
       variants: { label: "Size", options: ["Large", "XL", "Full desk mat"] },
       tags: ["setup", "competitive"]
     },
@@ -164,7 +160,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=900&auto=format&fit=crop",
       desc: "Broadcast voice without the broadcast studio. USB-C and XLR, tap-to-mute with an LED ring, and noise rejection that ignores your keyboard.",
       details: "USB-C + XLR · Tap-to-mute · Headphone monitoring · Shock mount included",
-      badge: "Creator pick", rating: 4.9, reviews: 776,
+      badge: "Creator pick",
       variants: { label: "Colour", options: ["Void Black", "Arctic White"] },
       tags: ["streaming", "creator", "setup"]
     },
@@ -173,7 +169,6 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=900&auto=format&fit=crop",
       desc: "400+ licensed arcade and 16-bit classics in a pocket cabinet with a crisp IPS screen and HDMI out for big-screen nostalgia nights.",
       details: "400+ built-in games · 3.5-inch IPS screen · HDMI out · 6-hour battery",
-      rating: 4.7, reviews: 594,
       variants: { label: "Colour", options: ["Retro Cream", "Void Black", "Arcade Red"] },
       tags: ["collector", "console", "portable"]
     }
@@ -222,9 +217,9 @@ const BRAND = {
     ]
   },
   reviews: [
-    { stars: 5, text: "The Vortex Pro ended my stick-drift era. Back paddles took a week to learn and now I can't play without them. Genuinely the best £69 I've spent on my setup.", name: "Jayden Okafor", meta: "London · Verified buyer" },
-    { stars: 5, text: "Nova talked me out of a £300 headset and into the Nebula X7 plus the HaloBar. Footsteps are crystal clear and my eyes stopped aching on late sessions. Rare honesty.", name: "Megan Hughes", meta: "Leeds · Verified buyer" },
-    { stars: 5, text: "Booked the free setup consultation before buying the Titan chair and Forge75. They planned it in phases around my budget — no hard sell, and the chair fixed my back.", name: "Tomasz Nowak", meta: "Manchester · Verified buyer" }
+    { text: "The Vortex Pro ended my stick-drift era. Back paddles took a week to learn and now I can't play without them. Genuinely the best £69 I've spent on my setup.", name: "Sample testimonial", meta: "For this concept design" },
+    { text: "Nova talked me out of a £300 headset and into the Nebula X7 plus the HaloBar. Footsteps are crystal clear and my eyes stopped aching on late sessions. Rare honesty.", name: "Sample testimonial", meta: "For this concept design" },
+    { text: "Booked the free setup consultation before buying the Titan chair and Forge75. They planned it in phases around my budget — no hard sell, and the chair fixed my back.", name: "Sample testimonial", meta: "For this concept design" }
   ],
   faqs: [
     { q: "Will this work with my PC or console?", a: "Most PIXELFORGE gear is tri-mode (2.4GHz, Bluetooth and USB-C) and works across PC, PlayStation, Xbox, Nintendo Switch and mobile. Each product page lists exact compatibility, and controllers and games let you pick your platform as a variant. Not sure? Ask Nova in the chat before you order." },

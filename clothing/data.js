@@ -74,7 +74,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1509942774463-acf339cf87d5?q=80&w=900&auto=format&fit=crop",
       desc: "The Drop 07 headline. 450gsm brushed fleece in signal orange, boxy through the body with a double-lined hood that actually stays up. You will be seen.",
       details: "450gsm cotton-blend fleece · Oversized unisex fit, take your usual size",
-      badge: "Drop 07", rating: 4.9, reviews: 842,
+      badge: "Drop 07",
       variants: { label: "Size", options: ["XS", "S", "M", "L", "XL"] },
       tags: ["statement", "colour", "oversized", "night"]
     },
@@ -83,7 +83,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=900&auto=format&fit=crop",
       desc: "Heavyweight grey marl with tonal chest embroidery and a kangaroo pocket deep enough for your whole life. The hoodie you will reach for daily.",
       details: "450gsm brushed fleece · Boxy fit, ribbed cuffs and hem",
-      badge: "Bestseller", rating: 4.8, reviews: 1217,
+      badge: "Bestseller",
       variants: { label: "Size", options: ["XS", "S", "M", "L", "XL"] },
       tags: ["everyday", "minimal", "oversized", "relaxed"]
     },
@@ -92,7 +92,6 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1578681994506-b8f463449011?q=80&w=900&auto=format&fit=crop",
       desc: "No hood, no noise. A clean black crewneck in loopback fleece with a small chest hit — layers under jackets, stands alone with cargos.",
       details: "400gsm loopback fleece · Regular-boxy fit",
-      rating: 4.7, reviews: 563,
       variants: { label: "Size", options: ["XS", "S", "M", "L", "XL"] },
       tags: ["minimal", "everyday", "night", "relaxed"]
     },
@@ -101,7 +100,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=900&auto=format&fit=crop",
       desc: "Ecru heavyweight tee with the archive KOVA chest print. 240gsm so it drapes like a proper tee should — boxy, not clingy.",
       details: "240gsm organic cotton · Dropped shoulder, boxy fit",
-      badge: "New", rating: 4.8, reviews: 394,
+      badge: "New",
       variants: { label: "Size", options: ["XS", "S", "M", "L", "XL"] },
       tags: ["statement", "everyday", "colour", "relaxed"]
     },
@@ -110,7 +109,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=900&auto=format&fit=crop",
       desc: "The perfect black tee, argued over for a year: heavyweight cotton, ribbed collar that keeps its shape, tiny tonal logo. Buy two.",
       details: "240gsm organic cotton · True to size, dropped shoulder",
-      badge: "Bestseller", rating: 4.9, reviews: 1893,
+      badge: "Bestseller",
       variants: { label: "Size", options: ["XS", "S", "M", "L", "XL"] },
       tags: ["minimal", "everyday", "night"]
     },
@@ -119,7 +118,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=900&auto=format&fit=crop",
       desc: "Cropped hoodie and wide-leg jogger in solar yellow, sold as a set because splitting them up would be a crime. Airport, studio, street — sorted.",
       details: "Brushed fleece set · Cropped top, wide-leg jogger with drawcord",
-      badge: "Limited", rating: 4.8, reviews: 287,
+      badge: "Limited",
       variants: { label: "Size", options: ["XS", "S", "M", "L", "XL"] },
       tags: ["statement", "colour", "relaxed", "oversized"]
     },
@@ -128,7 +127,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?q=80&w=900&auto=format&fit=crop",
       desc: "Six pockets, bungee-adjustable hem, tapered leg. Built for people who carry everything and still want a clean silhouette.",
       details: "Ripstop cotton twill · True to waist, adjustable hem",
-      badge: "Bestseller", rating: 4.8, reviews: 976,
+      badge: "Bestseller",
       variants: { label: "Size", options: ["XS", "S", "M", "L", "XL"] },
       tags: ["utility", "everyday", "night", "minimal"]
     },
@@ -137,7 +136,6 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?q=80&w=900&auto=format&fit=crop",
       desc: "Rigid black denim in a proper wide leg that pools over sneakers exactly right. No stretch, no fade games — just weight and shape.",
       details: "13oz rigid denim · High rise, wide leg",
-      rating: 4.7, reviews: 648,
       variants: { label: "Size", options: ["XS", "S", "M", "L", "XL"] },
       tags: ["oversized", "minimal", "night", "everyday"]
     },
@@ -146,7 +144,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=900&auto=format&fit=crop",
       desc: "Light-wash denim shorts with hand-finished distressing and a raw hem. Summer uniform, sorted — pairs with every tee we make.",
       details: "12oz denim, raw hem · Relaxed fit, true to waist",
-      badge: "New", rating: 4.6, reviews: 231,
+      badge: "New",
       variants: { label: "Size", options: ["XS", "S", "M", "L", "XL"] },
       tags: ["relaxed", "colour", "everyday"]
     },
@@ -155,7 +153,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1544923246-77307dd654cb?q=80&w=900&auto=format&fit=crop",
       desc: "Rigid indigo denim outside, deep sherpa lining inside, cut boxy enough to swallow a hoodie. The jacket that ends the layering debate.",
       details: "Denim shell, sherpa lining · Boxy fit, size up for heavy layers",
-      badge: "Limited", rating: 4.9, reviews: 412,
+      badge: "Limited",
       variants: { label: "Size", options: ["XS", "S", "M", "L", "XL"] },
       tags: ["utility", "everyday", "oversized", "night"]
     },
@@ -164,7 +162,6 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?q=80&w=900&auto=format&fit=crop",
       desc: "Structured five-panel cap with tonal embroidery and an adjustable strap. Bad hair day, good fit day — same solution.",
       details: "Cotton twill, adjustable strap · One size",
-      rating: 4.7, reviews: 519,
       variants: { label: "Colour", options: ["White", "Black", "Volt", "Stone"] },
       tags: ["minimal", "everyday", "utility"]
     },
@@ -173,7 +170,7 @@ const BRAND = {
       img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?q=80&w=900&auto=format&fit=crop",
       desc: "Court silhouette, cushioned cup sole and a signal-orange hit that ties Drop 07 together. Clean enough for wide-leg denim, loud enough to matter.",
       details: "Leather and mesh upper · True to size, size up half if between",
-      badge: "Drop 07", rating: 4.8, reviews: 733,
+      badge: "Drop 07",
       variants: { label: "Size", options: ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10", "UK 11"] },
       tags: ["statement", "colour", "everyday", "utility"]
     }
@@ -222,9 +219,9 @@ const BRAND = {
     ]
   },
   reviews: [
-    { stars: 5, text: "The Signal Orange Hoodie is stupidly good. Heavyweight, boxy, and I get asked about it every single time I wear it. KOVA sizing is spot on — usual size, perfect oversized fit.", name: "Jordan Mensah", meta: "London · Verified buyer" },
-    { stars: 5, text: "Bought the cargos for the pockets, stayed for the fit. Bungee hem over sneakers is elite. Kai in the chat sized me perfectly first try.", name: "Alisha Rahman", meta: "Manchester · Verified buyer" },
-    { stars: 5, text: "Third drop I've copped from and the quality keeps going up. Mono Black Tee hasn't lost its collar after twenty washes. This is my uniform brand now.", name: "Tomás Rivera", meta: "Bristol · Verified buyer" }
+    { text: "The Signal Orange Hoodie is stupidly good. Heavyweight, boxy, and I get asked about it every single time I wear it. KOVA sizing is spot on — usual size, perfect oversized fit.", name: "Sample testimonial", meta: "For this concept design" },
+    { text: "Bought the cargos for the pockets, stayed for the fit. Bungee hem over sneakers is elite. Kai in the chat sized me perfectly first try.", name: "Sample testimonial", meta: "For this concept design" },
+    { text: "Third drop I've copped from and the quality keeps going up. Mono Black Tee hasn't lost its collar after twenty washes. This is my uniform brand now.", name: "Sample testimonial", meta: "For this concept design" }
   ],
   faqs: [
     { q: "How does KOVA sizing run?", a: "Boxy and unisex by design. Take your usual size for the intended oversized fit on hoodies and sets, size down for a cleaner look. Tees are true to size with a dropped shoulder, bottoms are true to waist, and sneakers are true to size (size up half if you're between). Free 45-day returns if you want to try two." },
