@@ -9,7 +9,7 @@
    same buttons open WhatsApp with a pre-filled message.
    ============================================================ */
 window.SHOWCASE_CONFIG = {
-  WHATSAPP_NUMBER: "",
+  WHATSAPP_NUMBER: "2348105596897",
   OWNER_NAME: "Adams Oluwatimilehin",
   OWNER_ROLE: "Ecommerce Expert & Online Marketer",
   POSITIONING: "Stores that convert. Ads that scale."
